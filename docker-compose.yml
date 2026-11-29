@@ -1,0 +1,21 @@
+version: '3.8'
+
+services:
+  ai-tutor:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: ai_tutor_app
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - NODE_ENV=production
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+    volumes:
+      - tutor_data:/app/server/data
+    restart: unless-stopped
+
+volumes:
+  tutor_data:
+    driver: local

@@ -1,0 +1,43 @@
+import React from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { GraduationCap, Code2 } from 'lucide-react';
+
+export default function Navbar() {
+  const location = useLocation();
+
+  return (
+    <header className="sticky top-0 z-50 backdrop-blur-md bg-primary/80 border-b border-slate-800/80">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+        <Link to="/" className="flex items-center gap-3 group">
+          <div className="w-10 h-10 rounded-xl bg-accent text-primary flex items-center justify-center shadow-lg shadow-accent/25 group-hover:scale-105 transition-transform duration-200">
+            <GraduationCap className="w-5 h-5 text-primary" />
+          </div>
+          <div>
+            <div className="flex items-center gap-1.5 font-bold text-lg text-white tracking-tight">
+              <span>AI Tutor</span>
+              <span className="text-xs px-2 py-0.5 rounded-full bg-accent/10 text-accent border border-accent/20 font-medium">Pro</span>
+            </div>
+            <p className="text-xs text-slate-400">Master Any Skill with Adaptive AI</p>
+          </div>
+        </Link>
+
+        <nav className="flex items-center gap-4">
+          <Link
+            to="/"
+            className={`text-sm font-medium transition-colors px-3 py-1.5 rounded-lg ${
+              location.pathname === '/' 
+                ? 'bg-accent text-primary font-semibold shadow-sm' 
+                : 'text-slate-400 hover:text-accent hover:bg-slate-900'
+            }`}
+          >
+            Explore Skills
+          </Link>
+          <div className="flex items-center gap-2 text-xs font-medium text-slate-300 bg-slate-900 border border-slate-800 px-3 py-1.5 rounded-lg">
+            <Code2 className="w-3.5 h-3.5 text-accent" />
+            <span>Full-Stack Platform</span>
+          </div>
+        </nav>
+      </div>
+    </header>
+  );
+}

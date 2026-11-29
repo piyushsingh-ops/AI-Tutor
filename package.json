@@ -1,0 +1,17 @@
+{
+  "name": "ai-tutor-platform",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node server/test/api.test.js",
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently \"node server/src/index.js\" \"node client/node_modules/vite/bin/vite.js client\"",
+    "dev:server": "node --watch server/src/index.js",
+    "dev:client": "node client/node_modules/vite/bin/vite.js client",
+    "build": "node client/node_modules/vite/bin/vite.js build client",
+    "start": "node server/src/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.5"
+  }
+}
