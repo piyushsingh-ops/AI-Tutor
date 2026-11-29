@@ -15,7 +15,7 @@ function SkillRedirect() {
 export default function App() {
   return (
     <BrowserRouter>
-      <div className="min-h-screen bg-primary text-slate-100 flex flex-col font-sans">
+      <div className="min-h-screen bg-primary text-slate-100 flex flex-col font-inter">
         <Navbar />
         <main className="flex-1">
           <Routes>
