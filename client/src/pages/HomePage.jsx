@@ -81,21 +81,12 @@ export default function HomePage() {
         <div className="absolute bottom-0 left-0 -mb-12 -ml-12 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative max-w-3xl">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-accent/10 border border-accent/20 text-accent text-xs font-semibold mb-4">
-            <Sparkles className="w-3.5 h-3.5" />
-            <span>Interactive Multi-Disciplinary Learning Platform</span>
-          </div>
           <h1 className="text-4xl sm:text-5xl font-black text-white tracking-tight leading-tight">
             Learn, Understand & Acquire <br />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent via-emerald-300 to-teal-200">
               Any Skill in the World.
             </span>
           </h1>
-          <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Pick a skill or enter your own. Choose your level, then get an intelligent 
-            <strong className="text-accent"> 24/7 AI Tutor</strong>, an actionable <strong className="text-accent">Roadmap with time counters</strong>, 
-            handpicked <strong className="text-accent">Resources</strong>, and diagnostic <strong className="text-accent">Knowledge Quizzes</strong>.
-          </p>
 
           {/* Level Selector Bar */}
           <div className="mt-8 pt-6 border-t border-slate-800/80">
