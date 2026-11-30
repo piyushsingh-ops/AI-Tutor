@@ -32,6 +32,16 @@ const ICON_MAP = {
   Sparkles
 };
 
+const POPULAR_SKILLS = [
+  { id: 'chess', name: 'Chess', icon: Crown },
+  { id: 'guitar', name: 'Guitar', icon: Music },
+  { id: 'mathematics', name: 'Mathematics', icon: Calculator },
+  { id: 'machine-learning', name: 'Machine Learning', icon: Cpu },
+  { id: 'web-development', name: 'Coding', icon: Code },
+  { id: 'spanish', name: 'Spanish', icon: Languages },
+  { id: 'football', name: 'Football', icon: Activity },
+];
+
 export default function HomePage() {
   const [skills, setSkills] = useState([]);
   const [categories, setCategories] = useState({});
@@ -39,6 +49,7 @@ export default function HomePage() {
   const [selectedCategory, setSelectedCategory] = useState('All');
   const [level, setLevel] = useState('beginner');
   const [customInput, setCustomInput] = useState('');
+  const [showCustom, setShowCustom] = useState(false);
   const [loading, setLoading] = useState(true);
   const navigate = useNavigate();
 
@@ -76,9 +87,9 @@ export default function HomePage() {
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
       {/* Hero Section */}
-      <div className="relative overflow-hidden rounded-3xl bg-gradient-to-b from-primary via-[#1e1e26] to-primary border border-slate-800 p-8 sm:p-12 mb-12 shadow-2xl">
-        <div className="absolute top-0 right-0 -mt-12 -mr-12 w-96 h-96 bg-accent/10 rounded-full blur-3xl pointer-events-none" />
-        <div className="absolute bottom-0 left-0 -mb-12 -ml-12 w-96 h-96 bg-accent/5 rounded-full blur-3xl pointer-events-none" />
+      <div className="relative overflow-hidden rounded-3xl bg-primary border border-slate-800 p-8 sm:p-12 mb-12">
+
+
 
         <div className="relative max-w-3xl">
           <h1 className="text-4xl sm:text-5xl font-black text-white tracking-tight leading-tight">
@@ -116,29 +127,78 @@ export default function HomePage() {
             </div>
           </div>
 
-          {/* Custom Any Skill Form */}
-          <div className="mt-8">
-            <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-3">
-              2. Want to learn something specific? Type ANY skill below:
-            </label>
-            <form onSubmit={handleCustomSkill} className="flex gap-2">
-              <div className="relative flex-1">
-                <input
-                  type="text"
-                  placeholder="e.g. Quantum Computing, Watercolor, Pottery, Astrophysics, Spanish..."
-                  value={customInput}
-                  onChange={(e) => setCustomInput(e.target.value)}
-                  className="w-full bg-[#1e1e26] border border-slate-700 text-white rounded-xl px-4 py-3 text-sm focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent placeholder:text-slate-500"
-                />
-              </div>
+          {/* Skill Selection Section */}
+          <div className="mt-8 pt-6 border-t border-slate-800/80">
+            <div className="flex items-center justify-between mb-3">
+              <label className="block text-xs font-semibold uppercase tracking-wider text-slate-400">
+                2. Select a Popular Skill to Start Learning:
+              </label>
               <button
-                type="submit"
-                className="px-5 py-3 rounded-xl bg-accent hover:bg-emerald-400 text-primary font-bold text-sm flex items-center gap-2 shadow-lg shadow-accent/25 transition shrink-0"
+                type="button"
+                onClick={() => setShowCustom(prev => !prev)}
+                className="text-xs text-accent hover:underline flex items-center gap-1 font-medium transition cursor-pointer"
               >
-                <span>Generate Curriculum</span>
-                <ArrowRight className="w-4 h-4" />
+                <Plus className="w-3.5 h-3.5" />
+                <span>{showCustom ? 'Hide custom skill' : '+ Add custom skill'}</span>
               </button>
-            </form>
+            </div>
+
+            {/* Popular Skills Grid */}
+            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 xl:grid-cols-8 gap-2.5">
+              {POPULAR_SKILLS.map(skill => {
+                const Icon = skill.icon;
+                return (
+                  <button
+                    key={skill.id}
+                    type="button"
+                    onClick={() => handleLaunchSkill(skill.id)}
+                    className="p-3.5 rounded-xl border border-slate-800 bg-[#1e1e26] hover:bg-[#252530] hover:border-accent/60 text-slate-300 hover:text-accent transition-all duration-200 flex flex-col items-center justify-center gap-2 group text-center cursor-pointer shadow-sm hover:shadow-accent/10"
+                  >
+                    <div className="w-8 h-8 rounded-lg bg-primary group-hover:bg-accent/15 border border-slate-700/60 group-hover:border-accent/40 flex items-center justify-center text-slate-400 group-hover:text-accent transition-colors">
+                      <Icon className="w-4 h-4" />
+                    </div>
+                    <span className="text-xs font-semibold">{skill.name}</span>
+                  </button>
+                );
+              })}
+              <button
+                type="button"
+                onClick={() => setShowCustom(prev => !prev)}
+                className={`p-3.5 rounded-xl border transition-all duration-200 flex flex-col items-center justify-center gap-2 group text-center cursor-pointer ${
+                  showCustom 
+                    ? 'border-accent bg-accent/10 text-accent ring-1 ring-accent/40' 
+                    : 'border-dashed border-slate-700 bg-[#1e1e26]/60 hover:bg-[#1e1e26] hover:border-accent/60 text-slate-400 hover:text-accent'
+                }`}
+              >
+                <div className="w-8 h-8 rounded-lg bg-primary group-hover:bg-accent/15 border border-slate-700/60 group-hover:border-accent/40 flex items-center justify-center transition-colors">
+                  <Plus className="w-4 h-4" />
+                </div>
+                <span className="text-xs font-semibold">{showCustom ? 'Close' : 'Custom'}</span>
+              </button>
+            </div>
+
+            {/* Custom Skill Fallback Form */}
+            {showCustom && (
+              <form onSubmit={handleCustomSkill} className="flex flex-col sm:flex-row gap-2 mt-4 pt-4 border-t border-slate-800/60">
+                <div className="relative flex-1">
+                  <input
+                    type="text"
+                    placeholder="e.g. Quantum Computing, Watercolor, Pottery, Astrophysics, French..."
+                    value={customInput}
+                    onChange={(e) => setCustomInput(e.target.value)}
+                    autoFocus
+                    className="w-full bg-[#1e1e26] border border-slate-700 text-white rounded-xl px-4 py-2.5 text-sm focus:outline-none focus:border-accent focus:ring-1 focus:ring-accent placeholder:text-slate-500"
+                  />
+                </div>
+                <button
+                  type="submit"
+                  className="px-5 py-2.5 rounded-xl bg-accent hover:bg-emerald-400 text-primary font-bold text-sm flex items-center justify-center gap-2 shadow-lg shadow-accent/25 transition shrink-0 cursor-pointer"
+                >
+                  <span>Generate Curriculum</span>
+                  <ArrowRight className="w-4 h-4" />
+                </button>
+              </form>
+            )}
           </div>
         </div>
       </div>
