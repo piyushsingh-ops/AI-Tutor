@@ -1,25 +1,33 @@
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { 
-  fetchSkills 
+import {
+  fetchSkills
 } from '../services/api';
-import { 
-  Sparkles, 
-  Crown, 
-  Music, 
-  Calculator, 
-  Cpu, 
-  Code, 
-  Languages, 
-  Activity, 
-  Search, 
-  ArrowRight, 
-  Clock, 
-  GraduationCap, 
-  BookOpen, 
+import {
+  Sparkles,
+  Crown,
+  Music,
+  Calculator,
+  Cpu,
+  Code,
+  Languages,
+  Activity,
+  Search,
+  ArrowRight,
+  Clock,
+  GraduationCap,
+  BookOpen,
   CheckCircle,
   Plus
 } from 'lucide-react';
+
+import chessLogo from '../assets/skills/chess.jpg';
+import guitarLogo from '../assets/skills/guitar.jpg';
+import mathLogo from '../assets/skills/mathematics.jpg';
+import mlLogo from '../assets/skills/machine-learning.png';
+import codingLogo from '../assets/skills/coding.webp';
+import spanishLogo from '../assets/skills/spanish.png';
+import footballLogo from '../assets/skills/football.png';
 
 const ICON_MAP = {
   Crown,
@@ -33,13 +41,13 @@ const ICON_MAP = {
 };
 
 const POPULAR_SKILLS = [
-  { id: 'chess', name: 'Chess', icon: Crown },
-  { id: 'guitar', name: 'Guitar', icon: Music },
-  { id: 'mathematics', name: 'Mathematics', icon: Calculator },
-  { id: 'machine-learning', name: 'Machine Learning', icon: Cpu },
-  { id: 'web-development', name: 'Coding', icon: Code },
-  { id: 'spanish', name: 'Spanish', icon: Languages },
-  { id: 'football', name: 'Football', icon: Activity },
+  { id: 'chess', name: 'Chess', icon: Crown, logo: chessLogo },
+  { id: 'guitar', name: 'Guitar', icon: Music, logo: guitarLogo },
+  { id: 'mathematics', name: 'Mathematics', icon: Calculator, logo: mathLogo },
+  { id: 'machine-learning', name: 'Machine Learning', icon: Cpu, logo: mlLogo },
+  { id: 'web-development', name: 'Coding', icon: Code, logo: codingLogo },
+  { id: 'spanish', name: 'Spanish', icon: Languages, logo: spanishLogo },
+  { id: 'football', name: 'Football', icon: Activity, logo: footballLogo },
 ];
 
 export default function HomePage() {
@@ -69,8 +77,8 @@ export default function HomePage() {
   };
 
   const filteredSkills = skills.filter(s => {
-    const matchesSearch = s.name.toLowerCase().includes(search.toLowerCase()) || 
-                          s.description.toLowerCase().includes(search.toLowerCase());
+    const matchesSearch = s.name.toLowerCase().includes(search.toLowerCase()) ||
+      s.description.toLowerCase().includes(search.toLowerCase());
     const matchesCat = selectedCategory === 'All' || s.category === selectedCategory;
     return matchesSearch && matchesCat;
   });
@@ -105,11 +113,10 @@ export default function HomePage() {
                   key={lvl.id}
                   onClick={() => setLevel(lvl.id)}
                   type="button"
-                  className={`p-4 rounded-2xl border text-left transition-all duration-200 ${
-                    level === lvl.id
-                      ? 'border-accent text-accent bg-accent/10 ring-2 ring-accent/50 shadow-lg'
-                      : 'border-slate-800 bg-[#1e1e26] text-slate-400 hover:border-accent/40 hover:text-slate-200'
-                  }`}
+                  className={`p-4 rounded-2xl border text-left transition-all duration-200 ${level === lvl.id
+                    ? 'border-accent text-accent bg-accent/10 ring-2 ring-accent/50 shadow-lg'
+                    : 'border-slate-800 bg-[#1e1e26] text-slate-400 hover:border-accent/40 hover:text-slate-200'
+                    }`}
                 >
                   <div className={`font-bold text-base ${level === lvl.id ? 'text-accent' : 'text-white'}`}>{lvl.title}</div>
                   <div className="text-xs text-slate-400 mt-0.5">{lvl.subtitle}</div>
@@ -135,8 +142,16 @@ export default function HomePage() {
                     onClick={() => handleLaunchSkill(skill.id)}
                     className="p-3.5 rounded-xl border border-slate-800 bg-[#1e1e26] hover:bg-[#252530] hover:border-accent/60 text-slate-300 hover:text-accent transition-all duration-200 flex flex-col items-center justify-center gap-2 group text-center cursor-pointer shadow-sm hover:shadow-accent/10"
                   >
-                    <div className="w-8 h-8 rounded-lg bg-primary group-hover:bg-accent/15 border border-slate-700/60 group-hover:border-accent/40 flex items-center justify-center text-slate-400 group-hover:text-accent transition-colors">
-                      <Icon className="w-4 h-4" />
+                    <div className="w-8 h-8 rounded-full overflow-hidden bg-white border border-slate-700/60 group-hover:border-accent/60 flex items-center justify-center shrink-0">
+                      {skill.logo ? (
+                        <img 
+                          src={skill.logo} 
+                          alt={skill.name} 
+                          className="w-full h-full object-cover" 
+                        />
+                      ) : (
+                        <Icon className="w-4 h-4 text-slate-700" />
+                      )}
                     </div>
                     <span className="text-xs font-semibold">{skill.name}</span>
                   </button>
@@ -155,7 +170,7 @@ export default function HomePage() {
               Featured Skill Domains
             </h2>
             <p className="text-sm text-slate-400">
-              Curated master curricula ready for immediate study at your selected 
+              Curated master curricula ready for immediate study at your selected
               <span className="capitalize font-semibold text-accent"> {level} </span> level.
             </p>
           </div>
@@ -179,11 +194,10 @@ export default function HomePage() {
             <button
               key={cat}
               onClick={() => setSelectedCategory(cat)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${
-                selectedCategory === cat
-                  ? 'bg-accent text-primary font-bold shadow-md'
-                  : 'bg-[#1e1e26] text-slate-400 hover:text-accent hover:border-accent/40 border border-slate-800'
-              }`}
+              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition ${selectedCategory === cat
+                ? 'bg-accent text-primary font-bold shadow-md'
+                : 'bg-[#1e1e26] text-slate-400 hover:text-accent hover:border-accent/40 border border-slate-800'
+                }`}
             >
               {cat}
             </button>
