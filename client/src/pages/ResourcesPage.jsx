@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { fetchSkill, fetchResources } from '../services/api';
+import { getSavedResources, recordSkillActivity, toggleSavedResource } from '../utils/userStore';
 import SkillHeader from '../components/SkillHeader';
 import { 
   Library, 
@@ -23,11 +24,12 @@ export default function ResourcesPage() {
   const [resources, setResources] = useState([]);
   const [filterType, setFilterType] = useState('all');
   const [search, setSearch] = useState('');
-  const [savedIds, setSavedIds] = useState([]);
+  const [savedIds, setSavedIds] = useState(() => getSavedResources().map((r) => r.id));
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
     setLoading(true);
+    recordSkillActivity(id, currentLevel);
     Promise.all([
       fetchSkill(id, currentLevel),
       fetchResources(id, currentLevel)
@@ -48,6 +50,16 @@ export default function ResourcesPage() {
   };
 
   const toggleSave = (resId) => {
+    const resourceObj = resources.find((r) => r.id === resId);
+    if (resourceObj) {
+      const updated = toggleSavedResource(resourceObj, {
+        skillId: id,
+        skillName: skill?.name || id,
+        level: currentLevel,
+      });
+      setSavedIds(updated.map((r) => r.id));
+      return;
+    }
     setSavedIds(prev => 
       prev.includes(resId) ? prev.filter(x => x !== resId) : [...prev, resId]
     );

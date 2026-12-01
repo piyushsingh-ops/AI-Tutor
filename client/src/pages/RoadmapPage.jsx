@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { fetchSkill, fetchRoadmap, fetchProgress, saveUserProgress } from '../services/api';
+import { recordSkillActivity } from '../utils/userStore';
 import SkillHeader from '../components/SkillHeader';
 import { 
   Clock, 
@@ -25,6 +26,7 @@ export default function RoadmapPage() {
 
   useEffect(() => {
     setLoading(true);
+    recordSkillActivity(id, currentLevel);
     Promise.all([
       fetchSkill(id, currentLevel),
       fetchRoadmap(id, currentLevel),

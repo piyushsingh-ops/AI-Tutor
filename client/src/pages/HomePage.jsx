@@ -166,8 +166,8 @@ export default function HomePage() {
                   type="button"
                   aria-label={`Launch ${skill.name}`}
                   onClick={() => handleLaunchSkill(skill.id)}
-                  className="group p-4 bg-surface rounded-2xl border border-slate-800
-                             hover:border-accent/60 hover:shadow-xl hover:-translate-y-1
+                  className="group p-4 bg-[#14141a] hover:bg-[#181820] rounded-2xl border border-slate-700/50
+                             hover:border-accent/40 shadow-sm hover:shadow-md hover:shadow-black/20 hover:-translate-y-1
                              transition-all duration-200 flex flex-col items-center
                              justify-between min-h-[180px] cursor-pointer text-center"
                 >
@@ -254,7 +254,7 @@ export default function HomePage() {
               <div
                 key={skill.id}
                 onClick={() => handleLaunchSkill(skill.id)}
-                className="group relative bg-surface hover:bg-[#23232c] border border-slate-800 hover:border-accent/60 rounded-2xl p-6 transition-all duration-300 hover:shadow-xl hover:shadow-accent/10 hover:-translate-y-1 cursor-pointer flex flex-col justify-between"
+                className="group relative bg-[#14141a] hover:bg-[#181820] border border-slate-700/50 hover:border-accent/40 rounded-2xl p-6 transition-all duration-300 shadow-sm hover:shadow-md hover:shadow-black/20 hover:-translate-y-1 cursor-pointer flex flex-col justify-between"
               >
                 <div>
                   <div className="flex items-start justify-between gap-3 mb-4">

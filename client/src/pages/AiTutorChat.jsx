@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { fetchSkill, sendChatMessage } from '../services/api';
+import { recordSkillActivity } from '../utils/userStore';
 import SkillHeader from '../components/SkillHeader';
 import { 
   Bot, 
@@ -23,6 +24,7 @@ export default function AiTutorChat() {
   const messagesEndRef = useRef(null);
 
   useEffect(() => {
+    recordSkillActivity(id, currentLevel);
     fetchSkill(id, currentLevel)
       .then(data => {
         setSkill(data.skill);

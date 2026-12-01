@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useSearchParams, Link } from 'react-router-dom';
 import { fetchSkill, fetchQuiz, saveUserProgress } from '../services/api';
+import { recordSkillActivity } from '../utils/userStore';
 import SkillHeader from '../components/SkillHeader';
 import confetti from 'canvas-confetti';
 import { 
@@ -27,6 +28,7 @@ export default function TestPage() {
 
   useEffect(() => {
     setLoading(true);
+    recordSkillActivity(id, currentLevel);
     setSubmitted(false);
     setSelectedAnswers({});
     Promise.all([
