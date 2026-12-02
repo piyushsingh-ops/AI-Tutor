@@ -799,78 +799,235 @@
         {
           "id": "c-r-1",
           "type": "youtube",
-          "title": "Chess Beginner Guide: Rules and Fundamentals",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-1",
+          "title": "How To Play Chess: The Ultimate Beginner Guide",
           "url": "https://www.youtube.com/watch?v=OCSbzArwB10",
           "author": "GothamChess",
           "durationOrPages": "25 min video",
-          "description": "High-energy breakdown of every piece, legal checkmate, and common beginner blunders."
+          "description": "High-energy breakdown of every piece, legal checkmate, and common beginner blunders.",
+          "whyRecommended": "Builds clean intuition for legal moves, special rules, and avoiding early blunders."
+        },
+        {
+          "id": "c-r-11",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-2",
+          "title": "All The Chess Tactics You NEED To Know",
+          "url": "https://www.youtube.com/watch?v=W1gWHIpQNVU",
+          "author": "Chess.com",
+          "durationOrPages": "16 min video",
+          "description": "Clear visual walkthrough of forks, pins, skewers, and discovered attacks.",
+          "whyRecommended": "Directly reinforces Stage 2 core tactical motif recognition."
+        },
+        {
+          "id": "c-r-12",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-2",
+          "title": "Finding Chess Tactics is Hard UNTIL You Learn These 7 Rules",
+          "url": "https://www.youtube.com/watch?v=DYlvdBxWb8Q",
+          "author": "Remote Chess Academy",
+          "durationOrPages": "7 min video",
+          "description": "Practical rules for spotting checks, captures, and threats during real games.",
+          "whyRecommended": "Gives a repeatable tactical scan checklist for beginner games."
         },
         {
           "id": "c-r-2",
-          "type": "book",
-          "title": "Logical Chess: Move By Move",
-          "url": "https://www.amazon.com/dp/0713484640",
-          "author": "Irving Chernev",
-          "durationOrPages": "256 pages",
-          "description": "Every single move in 33 master games explained with zero jargon for beginner learners."
+          "type": "course",
+          "platform": "Lichess",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-1",
+          "title": "Lichess Learn Chess Basics",
+          "url": "https://lichess.org/learn",
+          "imageUrl": "https://lichess1.org/assets/logo/lichess-favicon-512.png",
+          "author": "Lichess",
+          "durationOrPages": "Interactive course",
+          "description": "Interactive board drills covering every piece movement, capture, castling, and checkmate.",
+          "whyRecommended": "Hands-on interactive practice directly reinforces Stage 1 piece mechanics."
+        },
+        {
+          "id": "c-r-13",
+          "type": "course",
+          "platform": "Chessable",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-3",
+          "title": "Chessable Beginner Courses & MoveTrainer",
+          "url": "https://www.chessable.com/courses/for-beginners/",
+          "imageUrl": "https://www.chessable.com/img/chessableSquarev2.png",
+          "author": "Chessable",
+          "durationOrPages": "Spaced-repetition courses",
+          "description": "Interactive spaced-repetition courses on openings, tactics, and checkmates.",
+          "whyRecommended": "Locks in opening principles and basic checkmates through active recall."
+        },
+        {
+          "id": "c-r-14",
+          "type": "course",
+          "platform": "Chess.com",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-3",
+          "title": "Chess.com Guided Lessons",
+          "url": "https://www.chess.com/lessons",
+          "imageUrl": "https://www.chess.com/bundles/web/images/social/share-lessons.26be89db.png",
+          "author": "Chess.com",
+          "durationOrPages": "Structured lessons",
+          "description": "Guided interactive lessons covering openings, tactics, strategy, and endgames.",
+          "whyRecommended": "Step-by-step interactive board drills aligned with Stage 1–4."
+        },
+        {
+          "id": "c-r-9",
+          "type": "tutorial",
+          "platform": "Lichess",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-2",
+          "title": "Lichess Tactical Practice (Forks, Pins & Skewers)",
+          "url": "https://lichess.org/practice",
+          "author": "Lichess",
+          "durationOrPages": "Guided puzzles",
+          "description": "Step-by-step tactical pattern drills organized by motif from mate-in-1 to forks and pins.",
+          "whyRecommended": "Directly trains pattern recognition for core beginner tactical motifs."
         },
         {
           "id": "c-r-3",
           "type": "article",
-          "title": "The 10 Golden Rules of Chess Openings",
-          "url": "https://www.chess.com/article/view/the-ten-golden-rules-of-chess-openings",
-          "author": "Chess.com University",
-          "durationOrPages": "8 min read",
-          "description": "Clear visual breakdown of center control, piece development, and king safety."
+          "platform": "Wikipedia",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-3",
+          "title": "Chess Opening Principles & Strategy",
+          "url": "https://en.wikipedia.org/wiki/Chess_opening",
+          "author": "Wikipedia Chess Reference",
+          "durationOrPages": "12 min read",
+          "description": "Clear overview of center control, piece development, king safety, and major opening families.",
+          "whyRecommended": "Concise checklist to apply before every opening at Stage 3."
+        },
+        {
+          "id": "c-r-2b",
+          "type": "book",
+          "platform": "Amazon",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-4",
+          "title": "Logical Chess: Move By Move",
+          "url": "https://www.amazon.com/dp/0713484640",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/0713484640-L.jpg?default=false",
+          "author": "Irving Chernev",
+          "durationOrPages": "256 pages",
+          "description": "Every single move in 33 master games explained with zero jargon for beginner learners.",
+          "whyRecommended": "Connects opening principles, tactics, and checkmating plans across full games."
+        },
+        {
+          "id": "c-r-15",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-3",
+          "title": "Chess Fundamentals",
+          "url": "https://openlibrary.org/works/OL4467962W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/7313798-L.jpg",
+          "author": "José Raúl Capablanca",
+          "durationOrPages": "246 pages",
+          "description": "Timeless classic by World Champion Capablanca teaching principles, endgames, and strategy.",
+          "whyRecommended": "Teaches crystal-clear positional logic and endgame fundamentals."
+        },
+        {
+          "id": "c-r-10",
+          "type": "docs",
+          "platform": "FIDE",
+          "difficulty": "beginner",
+          "roadmapTopicId": "c-b-1",
+          "title": "FIDE Laws of Chess (Official Rules Reference)",
+          "url": "https://handbook.fide.com/chapter/E012023",
+          "author": "FIDE",
+          "durationOrPages": "Official reference",
+          "description": "Official international rules governing castling, en passant, promotion, and draw conditions.",
+          "whyRecommended": "Authoritative reference whenever special rule edge cases arise."
         }
       ],
       "intermediate": [
         {
-          "id": "c-r-4",
-          "type": "book",
-          "title": "Silman's Complete Endgame Course",
-          "url": "https://www.amazon.com/dp/1890085103",
-          "author": "Jeremy Silman",
-          "durationOrPages": "530 pages",
-          "description": "Organized by player rating from 1000 to 2400; learn only the endgames you need at your level."
-        },
-        {
           "id": "c-r-5",
           "type": "youtube",
-          "title": "Understanding Pawn Structures and Strategy",
-          "url": "https://www.youtube.com/watch?v=kYv_8E4o5zM",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "c-i-4",
+          "title": "Introduction to Pawn Endgames | Principles of Chess Endgames",
+          "url": "https://www.youtube.com/watch?v=QUqq7wSLE78",
           "author": "Daniel Naroditsky",
-          "durationOrPages": "45 min video",
-          "description": "Grandmaster Daniel Naroditsky explains isolated pawns and outposts in real games."
+          "durationOrPages": "42 min video",
+          "description": "Grandmaster Daniel Naroditsky explains key pawn endgame principles, opposition, and outflanking.",
+          "whyRecommended": "Turns endgame pawn concepts into concrete winning plans."
+        },
+        {
+          "id": "c-r-4",
+          "type": "book",
+          "platform": "Amazon",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "c-i-4",
+          "title": "Silman's Complete Endgame Course",
+          "url": "https://www.amazon.com/dp/1890085103",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/1890085103-L.jpg?default=false",
+          "author": "Jeremy Silman",
+          "durationOrPages": "530 pages",
+          "description": "Organized by player rating from 1000 to 2400; learn only the endgames you need at your level.",
+          "whyRecommended": "Teaches Lucena, Philidor, and opposition in exact rating-appropriate order."
+        },
+        {
+          "id": "c-r-16",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "c-i-4",
+          "title": "Endgame Strategy",
+          "url": "https://openlibrary.org/works/OL9047079W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/4873042-L.jpg",
+          "author": "Mikhail Shereshevsky",
+          "durationOrPages": "218 pages",
+          "description": "Classic guide to strategic thinking in the endgame and converting structural edges.",
+          "whyRecommended": "Essential bridge from tactical calculation to endgame technique."
         },
         {
           "id": "c-r-6",
           "type": "paper",
+          "platform": "Chess Programming Wiki",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "c-i-1",
           "title": "Assessing Positional Value in Chess: Shannon vs Modern Evaluation",
-          "url": "https://en.wikipedia.org/wiki/Evaluation_function",
-          "author": "Claude Shannon & Chess Programming Wiki",
+          "url": "https://www.chessprogramming.org/Evaluation",
+          "author": "Chess Programming Wiki",
           "durationOrPages": "15 min read",
-          "description": "Analytical overview of how strategic chess features are weighted in position evaluation."
+          "description": "Analytical overview of how strategic chess features are weighted in position evaluation.",
+          "whyRecommended": "Sharpens positional judgment alongside tactical calculation."
         }
       ],
       "advanced": [
         {
           "id": "c-r-7",
           "type": "book",
-          "title": "Dvoretsky's Endgame Manual (5th Edition)",
-          "url": "https://www.amazon.com/dp/1949834162",
+          "platform": "Open Library",
+          "difficulty": "advanced",
+          "roadmapTopicId": "c-a-2",
+          "title": "Dvoretsky's Endgame Manual",
+          "url": "https://openlibrary.org/search?q=Dvoretsky+Endgame+Manual",
+          "imageUrl": "https://covers.openlibrary.org/b/id/936527-L.jpg",
           "author": "Mark Dvoretsky",
           "durationOrPages": "440 pages",
-          "description": "The definitive master-level reference for technical endgames and deep calculations."
+          "description": "The definitive master-level reference for technical endgames and deep calculations.",
+          "whyRecommended": "Essential benchmark for converting minimal edges and complex endgames."
         },
         {
           "id": "c-r-8",
           "type": "article",
+          "platform": "TheChessWorld",
+          "difficulty": "advanced",
+          "roadmapTopicId": "c-a-1",
           "title": "Prophylaxis: Thinking Like Anatoly Karpov",
           "url": "https://thechessworld.com/articles/strategy-technique/prophylaxis-art-preventing-opponents-plans/",
           "author": "TheChessWorld",
           "durationOrPages": "12 min read",
-          "description": "In-depth guide on restricting counterplay before launching your own offensive."
+          "description": "In-depth guide on restricting counterplay before launching your own offensive.",
+          "whyRecommended": "Directly deepens Stage 1 positional prophylaxis and restriction."
         }
       ]
     },
@@ -879,60 +1036,183 @@
         {
           "id": "g-r-1",
           "type": "youtube",
-          "title": "First Guitar Lesson: Learn Chords & Your First Song",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-1",
+          "title": "Guitar Lesson 1 - Absolute Beginner? Start Here!",
           "url": "https://www.youtube.com/watch?v=BBz-Jyr23M4",
+          "author": "Andy Guitar",
+          "durationOrPages": "16 min video",
+          "description": "Step-by-step absolute beginner guitar lesson covering hand setup, tuning, and your first open chords.",
+          "whyRecommended": "Builds proper fretting hand posture and clean open chord switches from day one."
+        },
+        {
+          "id": "g-r-8",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-4",
+          "title": "Scale for Beginners. Start Here.",
+          "url": "https://www.youtube.com/watch?v=i4zGDoRvn5o",
           "author": "JustinGuitar",
-          "durationOrPages": "20 min video",
-          "description": "The world standard beginner guitar course: step-by-step hand setup and clean chord switches."
+          "durationOrPages": "12 min video",
+          "description": "Clear introduction to playing your first minor pentatonic scale with clean alternate picking.",
+          "whyRecommended": "Directly supports Stage 4 minor pentatonic scale fundamentals."
+        },
+        {
+          "id": "g-r-9",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-2",
+          "title": "HOW TO VISUALIZE CHORDS & SCALES: A simple, step-by-step method",
+          "url": "https://www.youtube.com/watch?v=Qd8pyJ9A5W8",
+          "author": "Fret Science",
+          "durationOrPages": "8 min video",
+          "description": "Visual framework connecting chord shapes and fretboard patterns effortlessly.",
+          "whyRecommended": "Helps beginners connect open chord shapes to the wider fretboard."
+        },
+        {
+          "id": "g-r-7",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-4",
+          "title": "Guitar Scales and Chord Progressions",
+          "url": "https://www.coursera.org/learn/guitar-scales-chord-progressions",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~COURSE!~guitar-scales-chord-progressions/XDP~COURSE!~guitar-scales-chord-progressions.jpeg",
+          "author": "Berklee College of Music",
+          "durationOrPages": "4-week online course",
+          "description": "Structured lessons on minor pentatonic scales, major scales, and chord progressions.",
+          "whyRecommended": "Connects open chords directly to Stage 4 scale patterns."
+        },
+        {
+          "id": "g-r-10",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-1",
+          "title": "Guitar for Beginners (Berklee College of Music)",
+          "url": "https://www.coursera.org/learn/guitar",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~COURSE!~guitar/XDP~COURSE!~guitar.jpeg",
+          "author": "Berklee College of Music",
+          "durationOrPages": "4-week online course",
+          "description": "University-structured course covering guitar anatomy, tuning, chords, and scales.",
+          "whyRecommended": "Structured Berklee curriculum building clean foundational technique."
+        },
+        {
+          "id": "g-r-11",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-3",
+          "title": "Play Guitar Specialization",
+          "url": "https://www.coursera.org/specializations/play-guitar",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~play-guitar/XDP~SPECIALIZATION!~play-guitar.jpeg",
+          "author": "Berklee College of Music",
+          "durationOrPages": "Specialization",
+          "description": "Multi-course track covering rhythm, chord progressions, and practical performance.",
+          "whyRecommended": "Develops steady rhythm and chord transition fluency."
         },
         {
           "id": "g-r-2",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-3",
           "title": "Guitar Aerobics: A 52-Week Daily Workout",
           "url": "https://www.amazon.com/dp/1423414357",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/1423414357-L.jpg?default=false",
           "author": "Troy Nelson",
           "durationOrPages": "112 pages",
-          "description": "Daily exercises covering alternate picking, string skipping, bending, and rhythm."
+          "description": "Daily exercises covering alternate picking, string skipping, bending, and rhythm.",
+          "whyRecommended": "Provides disciplined 10-minute daily drills for strumming and picking precision."
+        },
+        {
+          "id": "g-r-12",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-2",
+          "title": "Guitar All-in-One For Dummies",
+          "url": "https://openlibrary.org/works/OL15186510W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/10671842-L.jpg",
+          "author": "Jon Chappell",
+          "durationOrPages": "Reference book",
+          "description": "Comprehensive beginner-friendly reference covering chords, strumming, tabs, and styles.",
+          "whyRecommended": "Great all-around reference handbook alongside daily practice."
         },
         {
           "id": "g-r-3",
-          "type": "article",
+          "type": "tutorial",
+          "platform": "Ultimate Guitar",
+          "difficulty": "beginner",
+          "roadmapTopicId": "g-b-4",
           "title": "How to Read Guitar Tablature (Tabs) in 5 Minutes",
           "url": "https://www.ultimate-guitar.com/lessons/for_beginners/how_to_read_tabs.html",
           "author": "Ultimate Guitar",
           "durationOrPages": "6 min read",
-          "description": "Quick illustrated primer on symbols: h (hammer-on), p (pull-off), / (slide), and b (bend)."
+          "description": "Quick illustrated primer on symbols: h (hammer-on), p (pull-off), / (slide), and b (bend).",
+          "whyRecommended": "Unlocks reading guitar tabs and minor pentatonic scale diagrams quickly."
         }
       ],
       "intermediate": [
         {
           "id": "g-r-4",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "g-i-2",
           "title": "The Advancing Guitarist",
           "url": "https://www.amazon.com/dp/0881885894",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/0881885894-L.jpg?default=false",
           "author": "Mick Goodrick",
           "durationOrPages": "120 pages",
-          "description": "Philosophical and practical exercises on single-string scales, triads, and voice leading."
+          "description": "Philosophical and practical exercises on single-string scales, triads, and voice leading.",
+          "whyRecommended": "Transforms isolated chord shapes into connected fretboard knowledge."
+        },
+        {
+          "id": "g-r-13",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "g-i-2",
+          "title": "Guitar Theory For Dummies",
+          "url": "https://openlibrary.org/works/OL19708382W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/12440073-L.jpg",
+          "author": "Desi Serna",
+          "durationOrPages": "384 pages",
+          "description": "Applies intervals, triads, and scale harmony directly onto the guitar fretboard.",
+          "whyRecommended": "Demystifies fretboard intervals and chord-scale relationships."
         },
         {
           "id": "g-r-5",
           "type": "youtube",
-          "title": "Visualizing Triads All Over the Fretboard",
-          "url": "https://www.youtube.com/watch?v=y2hKk-k9kEQ",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "g-i-2",
+          "title": "How Triads TRULY Unlock The Fretboard (Ft. Ariel Posen)",
+          "url": "https://www.youtube.com/watch?v=rh6HEF5Dy2I",
           "author": "Paul Davids",
-          "durationOrPages": "18 min video",
-          "description": "Unlock the entire neck by breaking down major and minor triads into string sets."
+          "durationOrPages": "16 min video",
+          "description": "Unlock the entire neck by breaking down major and minor triads across string sets.",
+          "whyRecommended": "Visualizes triad inversions cleanly across string sets 1-2-3 and 2-3-4."
         }
       ],
       "advanced": [
         {
           "id": "g-r-6",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "advanced",
+          "roadmapTopicId": "g-a-1",
           "title": "Chord Chemistry",
           "url": "https://www.amazon.com/dp/0898986966",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/0898986966-L.jpg?default=false",
           "author": "Ted Greene",
           "durationOrPages": "112 pages",
-          "description": "Legendary jazz harmony compendium covering voice-leading, polytonal chords, and substitutions."
+          "description": "Legendary jazz harmony compendium covering voice-leading, polytonal chords, and substitutions.",
+          "whyRecommended": "Deepens harmonic vocabulary for modal improvisation and polyphonic arrangements."
         }
       ]
     },
@@ -941,60 +1221,236 @@
         {
           "id": "m-r-1",
           "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-1",
           "title": "Algebra Basics: What Is Algebra?",
           "url": "https://www.youtube.com/watch?v=NybHckSEQBI",
           "author": "Math Antics",
           "durationOrPages": "12 min video",
-          "description": "Visual and friendly introduction to algebraic variables, terms, and balance."
+          "description": "Visual and friendly introduction to algebraic variables, terms, and balance.",
+          "whyRecommended": "Clarifies equation balancing and variables before solving systems."
+        },
+        {
+          "id": "m-r-11",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-1",
+          "title": "Linear Equations - Algebra",
+          "url": "https://www.youtube.com/watch?v=Ft2_QtXAnh8",
+          "author": "The Organic Chemistry Tutor",
+          "durationOrPages": "32 min video",
+          "description": "Worked examples of solving linear equations, slopes, and coordinate graphing.",
+          "whyRecommended": "Step-by-step practice problems for Stage 1 equation solving."
+        },
+        {
+          "id": "m-r-12",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-3",
+          "title": "Intro to Matrices & Vectors",
+          "url": "https://www.youtube.com/watch?v=yRwQ7A6jVLk",
+          "author": "The Organic Chemistry Tutor",
+          "durationOrPages": "11 min video",
+          "description": "Accessible bridge from basic algebra into matrix notation and operations.",
+          "whyRecommended": "Prepares algebraic intuition for higher math."
+        },
+        {
+          "id": "m-r-7",
+          "type": "course",
+          "platform": "Khan Academy",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-1",
+          "title": "Algebra 1 Full Interactive Course",
+          "url": "https://www.khanacademy.org/math/algebra",
+          "imageUrl": "https://cdn.kastatic.org/images/khan-logo-dark-background-2.png",
+          "author": "Khan Academy",
+          "durationOrPages": "Self-paced course",
+          "description": "Video lessons and interactive problem sets covering linear equations, quadratics, and functions.",
+          "whyRecommended": "Provides immediate step-by-step feedback for algebra and quadratic practice."
+        },
+        {
+          "id": "m-r-13",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-2",
+          "title": "Introduction to Mathematical Thinking",
+          "url": "https://www.coursera.org/learn/mathematical-thinking",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~COURSE!~mathematical-thinking/XDP~COURSE!~mathematical-thinking.jpeg",
+          "author": "Stanford University",
+          "durationOrPages": "Self-paced course",
+          "description": "Learn how mathematicians analyze equations, logic, and rigorous problem solving.",
+          "whyRecommended": "Builds lasting analytical habits beyond rote memorization."
+        },
+        {
+          "id": "m-r-8",
+          "type": "tutorial",
+          "platform": "Paul's Online Math Notes",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-2",
+          "title": "Algebra & Quadratics Worked Notes",
+          "url": "https://tutorial.math.lamar.edu/Classes/Alg/Alg.aspx",
+          "author": "Paul Dawkins (Lamar University)",
+          "durationOrPages": "Reference notes",
+          "description": "Detailed worked examples of exponents, factoring, quadratic equations, and graphing.",
+          "whyRecommended": "Clear written walkthroughs for completing the square and factoring."
         },
         {
           "id": "m-r-2",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "beginner",
+          "roadmapTopicId": "m-b-3",
           "title": "Precalculus in a Nutshell",
           "url": "https://www.amazon.com/dp/1592441300",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/1592441300-L.jpg?default=false",
           "author": "George F. Simmons",
           "durationOrPages": "128 pages",
-          "description": "Concise, elegant overview of geometry, algebra, and trigonometry essentials."
+          "description": "Concise, elegant overview of geometry, algebra, and trigonometry essentials.",
+          "whyRecommended": "Bridges algebra directly into trigonometry and the unit circle."
         }
       ],
       "intermediate": [
         {
           "id": "m-r-3",
           "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "m-i-1",
           "title": "Essence of Calculus (Full Series)",
-          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
+          "url": "https://www.youtube.com/watch?v=WUvTyaaNkzM&list=PLZHQObOWTQDMsr9K-rj53DwVRMYO3t5Yr",
           "author": "3Blue1Brown",
           "durationOrPages": "12 part playlist",
-          "description": "Iconic visual geometric intuitions behind derivatives, integrals, and chain rule."
+          "description": "Iconic visual geometric intuitions behind derivatives, integrals, and chain rule.",
+          "whyRecommended": "Builds deep geometric intuition for limits, derivatives, and integration."
+        },
+        {
+          "id": "m-r-14",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "m-i-1",
+          "title": "Understand Calculus in 35 Minutes",
+          "url": "https://www.youtube.com/watch?v=WsQQvHm4lSw",
+          "author": "The Organic Chemistry Tutor",
+          "durationOrPages": "36 min video",
+          "description": "Fast, problem-focused overview of limits, derivatives, and integration rules.",
+          "whyRecommended": "Great formula and example refresher for differential and integral calculus."
+        },
+        {
+          "id": "m-r-9",
+          "type": "course",
+          "platform": "MIT Open Learning",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "m-i-2",
+          "title": "Calculus 1A: Differentiation",
+          "url": "https://openlearninglibrary.mit.edu/courses/course-v1:MITx+18.01.1x+2T2019/about",
+          "imageUrl": "https://openlearninglibrary.mit.edu/asset-v1:MITx+18.01.1x+2T2019+type@asset+block@course_image.jpg",
+          "author": "MIT Open Learning",
+          "durationOrPages": "Self-paced course",
+          "description": "MIT calculus sequence covering limits, derivatives, and applications.",
+          "whyRecommended": "Pairs visual intuition with MIT problem sets and worked solutions."
+        },
+        {
+          "id": "m-r-15",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "m-i-3",
+          "title": "Mathematics for Machine Learning Specialization",
+          "url": "https://www.coursera.org/specializations/mathematics-machine-learning",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~mathematics-machine-learning/XDP~SPECIALIZATION!~mathematics-machine-learning.jpeg",
+          "author": "Imperial College London",
+          "durationOrPages": "3-course specialization",
+          "description": "Applied linear algebra, multivariable calculus, and PCA taught visually.",
+          "whyRecommended": "Connects vectors, matrices, and calculus directly to modern applications."
         },
         {
           "id": "m-r-4",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "m-i-1",
           "title": "Calculus Made Easy",
           "url": "https://www.amazon.com/dp/0312185480",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/0312185480-L.jpg?default=false",
           "author": "Silvanus P. Thompson & Martin Gardner",
           "durationOrPages": "330 pages",
-          "description": "Classic, approachable masterclass demystifying differential and integral calculus."
+          "description": "Classic, approachable masterclass demystifying differential and integral calculus.",
+          "whyRecommended": "Breaks down derivatives and integrals in plain, intuitive language."
+        },
+        {
+          "id": "m-r-16",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "m-i-2",
+          "title": "Calculus: Early Transcendentals",
+          "url": "https://openlibrary.org/works/OL7950355W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/4664805-L.jpg",
+          "author": "James Stewart",
+          "durationOrPages": "1100+ pages",
+          "description": "Definitive university calculus textbook packed with exercises and visual proofs.",
+          "whyRecommended": "Comprehensive problem bank for mastering differentiation and integration."
         }
       ],
       "advanced": [
         {
           "id": "m-r-5",
           "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "advanced",
+          "roadmapTopicId": "m-a-2",
           "title": "Essence of Linear Algebra",
-          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
+          "url": "https://www.youtube.com/watch?v=fNk_zzaMoSs&list=PLZHQObOWTQDPD3MizzM2xVFitgF8hE_ab",
           "author": "3Blue1Brown",
           "durationOrPages": "16 part playlist",
-          "description": "Visual animations of vector spaces, linear transformations, matrices, and eigenvectors."
+          "description": "Visual animations of vector spaces, linear transformations, matrices, and eigenvectors.",
+          "whyRecommended": "Makes eigenvalues, eigenvectors, and linear transformations visually unforgettable."
         },
         {
           "id": "m-r-6",
-          "type": "paper",
-          "title": "Linear Algebra and Its Applications (Key Notes)",
+          "type": "course",
+          "platform": "MIT OpenCourseWare",
+          "difficulty": "advanced",
+          "roadmapTopicId": "m-a-2",
+          "title": "18.06 Linear Algebra (MIT OpenCourseWare)",
           "url": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/",
+          "imageUrl": "https://ocw.mit.edu/courses/18-06-linear-algebra-spring-2010/862a5bbedf159572528b0f0766d1e611_18-06s10.jpg",
           "author": "Prof. Gilbert Strang (MIT)",
-          "durationOrPages": "Course Notes",
-          "description": "Foundational MIT open course notes on fundamental subspaces and SVD."
+          "durationOrPages": "Full lectures & notes",
+          "description": "Foundational MIT open course lectures and notes on fundamental subspaces and SVD.",
+          "whyRecommended": "Gold-standard university curriculum on eigenspaces and spectral decomposition."
+        },
+        {
+          "id": "m-r-17",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "advanced",
+          "roadmapTopicId": "m-a-2",
+          "title": "Linear Algebra",
+          "url": "https://openlibrary.org/works/OL5843663W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/4674120-L.jpg",
+          "author": "Eric Carlen",
+          "durationOrPages": "Reference textbook",
+          "description": "Rigorous treatment of vector spaces, eigenvalues, orthogonality, and spectral theorems.",
+          "whyRecommended": "Solid theoretical textbook for Stage 2 spectral decomposition."
+        },
+        {
+          "id": "m-r-10",
+          "type": "docs",
+          "platform": "Wolfram MathWorld",
+          "difficulty": "advanced",
+          "roadmapTopicId": "m-a-1",
+          "title": "Vector Calculus & Gradient Reference",
+          "url": "https://mathworld.wolfram.com/Gradient.html",
+          "author": "Wolfram MathWorld",
+          "durationOrPages": "Technical reference",
+          "description": "Formal definitions, identities, and theorems for gradients, Jacobians, and vector fields.",
+          "whyRecommended": "Precise mathematical reference for multivariable calculus proofs and identities."
         }
       ]
     },
@@ -1003,60 +1459,234 @@
         {
           "id": "ml-r-1",
           "type": "youtube",
-          "title": "Machine Learning Explained in 100 Seconds",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-1",
+          "title": "Machine Learning | What Is Machine Learning?",
           "url": "https://www.youtube.com/watch?v=ukzFI9rgwfU",
-          "author": "Fireship",
-          "durationOrPages": "2 min overview",
-          "description": "Ultra-fast breakdown of supervised, unsupervised, and reinforcement learning."
+          "author": "Simplilearn",
+          "durationOrPages": "8 min video",
+          "description": "Clear visual breakdown of supervised, unsupervised, and reinforcement learning.",
+          "whyRecommended": "Quick big-picture map of ML paradigms before diving into code."
+        },
+        {
+          "id": "ml-r-14",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-2",
+          "title": "PyTorch for Deep Learning & Machine Learning – Full Course",
+          "url": "https://www.youtube.com/watch?v=V_xro1bcAuA",
+          "author": "freeCodeCamp.org",
+          "durationOrPages": "25 hour course",
+          "description": "Comprehensive hands-on tensor, gradient, and ML workflow walkthrough in Python.",
+          "whyRecommended": "Practical end-to-end coding foundation in Python ML tooling."
+        },
+        {
+          "id": "ml-r-7",
+          "type": "docs",
+          "platform": "NumPy Docs",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-1",
+          "title": "NumPy: The Absolute Basics for Beginners",
+          "url": "https://numpy.org/doc/stable/user/absolute_beginners.html",
+          "author": "NumPy Contributors",
+          "durationOrPages": "Official guide",
+          "description": "Official walkthrough of array creation, indexing, slicing, and broadcasting.",
+          "whyRecommended": "Essential official documentation for Stage 1 vectorized NumPy workflows."
+        },
+        {
+          "id": "ml-r-8",
+          "type": "docs",
+          "platform": "Pandas Docs",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-1",
+          "title": "Pandas Getting Started Tutorials",
+          "url": "https://pandas.pydata.org/docs/getting_started/intro_tutorials/",
+          "author": "Pandas Contributors",
+          "durationOrPages": "Official tutorials",
+          "description": "Official interactive tutorials covering DataFrames, filtering, groupby, and cleaning.",
+          "whyRecommended": "Directly supports exploratory data analysis and handling missing values."
+        },
+        {
+          "id": "ml-r-9",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-2",
+          "title": "Machine Learning Specialization",
+          "url": "https://www.coursera.org/specializations/machine-learning-introduction",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~machine-learning-introduction/XDP~SPECIALIZATION!~machine-learning-introduction.jpeg",
+          "author": "Andrew Ng (DeepLearning.AI)",
+          "durationOrPages": "3-course specialization",
+          "description": "Industry-renowned introduction to linear regression, gradient descent, and classification.",
+          "whyRecommended": "Builds rock-solid intuition for cost functions, gradient descent, and logistic regression."
+        },
+        {
+          "id": "ml-r-15",
+          "type": "course",
+          "platform": "Google Developers",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-2",
+          "title": "Google Machine Learning Crash Course",
+          "url": "https://developers.google.com/machine-learning/crash-course",
+          "imageUrl": "https://developers.google.com/static/site-assets/images/home/developers-landing-social-media.png",
+          "author": "Google ML Education",
+          "durationOrPages": "Interactive course",
+          "description": "Free interactive course with visualizations on loss, gradient descent, and classification.",
+          "whyRecommended": "Visual interactive playgrounds for gradient descent and model evaluation."
+        },
+        {
+          "id": "ml-r-10",
+          "type": "docs",
+          "platform": "Scikit-Learn Docs",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-3",
+          "title": "Scikit-Learn Supervised Learning User Guide",
+          "url": "https://scikit-learn.org/stable/supervised_learning.html",
+          "author": "Scikit-Learn",
+          "durationOrPages": "Official docs",
+          "description": "Authoritative documentation with code snippets for regression, trees, and model metrics.",
+          "whyRecommended": "Best reference for implementing and evaluating classifiers properly."
         },
         {
           "id": "ml-r-2",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-2",
           "title": "Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow",
           "url": "https://www.amazon.com/dp/1098125975",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/1098125975-L.jpg?default=false",
           "author": "Aurélien Géron",
           "durationOrPages": "850 pages",
-          "description": "The industry standard practical guide with runnable code and real-world pipelines."
+          "description": "The industry standard practical guide with runnable code and real-world pipelines.",
+          "whyRecommended": "Bridges foundational ML theory with clean, production-ready Python workflows."
+        },
+        {
+          "id": "ml-r-16",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "beginner",
+          "roadmapTopicId": "ml-b-3",
+          "title": "Python Machine Learning",
+          "url": "https://openlibrary.org/works/OL19667740W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/10144350-L.jpg",
+          "author": "Sebastian Raschka",
+          "durationOrPages": "450+ pages",
+          "description": "Clear code-first guide to Scikit-Learn classifiers, feature engineering, and evaluation.",
+          "whyRecommended": "Excellent practical companion for Stage 3 classification & tuning."
         }
       ],
       "intermediate": [
         {
           "id": "ml-r-3",
           "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "ml-i-1",
           "title": "Neural Networks: Deep Learning by 3Blue1Brown",
-          "url": "https://www.youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
+          "url": "https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi",
           "author": "3Blue1Brown",
           "durationOrPages": "4 part playlist",
-          "description": "Visual breakdown of multilayer perceptrons, gradient descent, and backprop calculus."
+          "description": "Visual breakdown of multilayer perceptrons, gradient descent, and backprop calculus.",
+          "whyRecommended": "Makes backpropagation gradients and matrix operations intuitive."
+        },
+        {
+          "id": "ml-r-11",
+          "type": "tutorial",
+          "platform": "PyTorch Docs",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "ml-i-2",
+          "title": "Learn the Basics — Official PyTorch Tutorials",
+          "url": "https://pytorch.org/tutorials/beginner/basics/intro.html",
+          "author": "PyTorch Team",
+          "durationOrPages": "Official tutorial",
+          "description": "Official step-by-step guide to tensors, Datasets, nn.Module, autograd, and training loops.",
+          "whyRecommended": "Official hands-on foundation for Stage 2 Deep Learning with PyTorch."
+        },
+        {
+          "id": "ml-r-12",
+          "type": "course",
+          "platform": "fast.ai",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "ml-i-3",
+          "title": "Practical Deep Learning for Coders",
+          "url": "https://course.fast.ai/",
+          "imageUrl": "https://course.fast.ai/www/social.png",
+          "author": "Jeremy Howard",
+          "durationOrPages": "Free video course",
+          "description": "Code-first deep learning course covering CNNs, regularization, and validation strategies.",
+          "whyRecommended": "Sharpens practical model evaluation and hyperparameter tuning skills."
+        },
+        {
+          "id": "ml-r-17",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "ml-i-1",
+          "title": "Deep Learning Specialization",
+          "url": "https://www.coursera.org/specializations/deep-learning",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~deep-learning/XDP~SPECIALIZATION!~deep-learning.jpeg",
+          "author": "DeepLearning.AI",
+          "durationOrPages": "5-course specialization",
+          "description": "Comprehensive training on neural networks, optimization, CNNs, and sequence models.",
+          "whyRecommended": "Industry benchmark curriculum for backpropagation and deep architectures."
         },
         {
           "id": "ml-r-4",
           "type": "book",
+          "platform": "MIT Press (Free Online)",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "ml-i-1",
           "title": "Deep Learning (Adaptive Computation and Machine Learning)",
           "url": "https://www.deeplearningbook.org/",
+          "imageUrl": "https://covers.openlibrary.org/b/id/8086288-L.jpg",
           "author": "Ian Goodfellow, Yoshua Bengio, Aaron Courville",
           "durationOrPages": "800 pages",
-          "description": "The authoritative textbook on modern neural architectures and optimization."
+          "description": "The authoritative textbook on modern neural architectures and optimization.",
+          "whyRecommended": "Rigorous theoretical grounding for neural networks and regularization."
         }
       ],
       "advanced": [
         {
           "id": "ml-r-5",
           "type": "paper",
+          "platform": "arXiv",
+          "difficulty": "advanced",
+          "roadmapTopicId": "ml-a-1",
           "title": "Attention Is All You Need (Original Transformer Paper)",
           "url": "https://arxiv.org/abs/1706.03762",
           "author": "Vaswani et al. (Google Brain & Research)",
           "durationOrPages": "15 pages",
-          "description": "The seminal paper introducing self-attention mechanisms that power all modern LLMs."
+          "description": "The seminal paper introducing self-attention mechanisms that power all modern LLMs.",
+          "whyRecommended": "Primary source for scaled dot-product attention and multi-head architecture."
         },
         {
           "id": "ml-r-6",
           "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "advanced",
+          "roadmapTopicId": "ml-a-1",
           "title": "Let's build GPT: from scratch, in code, spelled out",
           "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
           "author": "Andrej Karpathy",
           "durationOrPages": "2 hours video",
-          "description": "Build a character-level generative transformer in PyTorch step-by-step from zero."
+          "description": "Build a character-level generative transformer in PyTorch step-by-step from zero.",
+          "whyRecommended": "Best line-by-line code walkthrough of causal self-attention in PyTorch."
+        },
+        {
+          "id": "ml-r-13",
+          "type": "docs",
+          "platform": "Hugging Face",
+          "difficulty": "advanced",
+          "roadmapTopicId": "ml-a-2",
+          "title": "Hugging Face PEFT Documentation (LoRA & QLoRA)",
+          "url": "https://huggingface.co/docs/peft/index",
+          "author": "Hugging Face",
+          "durationOrPages": "Official docs",
+          "description": "Official documentation for parameter-efficient fine-tuning with LoRA and quantized models.",
+          "whyRecommended": "Authoritative implementation guide for Stage 2 LLM fine-tuning."
         }
       ]
     },
@@ -1065,51 +1695,248 @@
         {
           "id": "w-r-1",
           "type": "youtube",
-          "title": "HTML & CSS Full Course for Beginners",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-1",
+          "title": "Learn HTML5 and CSS3 From Scratch - Full Course",
           "url": "https://www.youtube.com/watch?v=mU6anWqZJcc",
+          "author": "freeCodeCamp.org",
+          "durationOrPages": "11 hours video",
+          "description": "Comprehensive, zero-prior-knowledge walkthrough of modern HTML and CSS layout.",
+          "whyRecommended": "Great structured video walkthrough for semantic HTML, Flexbox, and Grid."
+        },
+        {
+          "id": "w-r-12",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-2",
+          "title": "What is Node.js? JavaScript Back-End Tutorial",
+          "url": "https://www.youtube.com/watch?v=P-fDVxjSXEw",
+          "author": "Coding2GO",
+          "durationOrPages": "8 min video",
+          "description": "Clear breakdown of how JavaScript runs outside the browser on Node.js servers.",
+          "whyRecommended": "Connects browser JavaScript directly into full-stack backend execution."
+        },
+        {
+          "id": "w-r-6",
+          "type": "docs",
+          "platform": "MDN Web Docs",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-1",
+          "title": "MDN Learn Web Development: HTML & CSS",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development",
+          "author": "Mozilla (MDN)",
+          "durationOrPages": "Official curriculum",
+          "description": "Canonical web standards curriculum covering semantic HTML, CSS layout, and responsive design.",
+          "whyRecommended": "Industry-standard official web documentation for HTML, CSS, and JavaScript."
+        },
+        {
+          "id": "w-r-7",
+          "type": "course",
+          "platform": "freeCodeCamp",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-2",
+          "title": "JavaScript Algorithms and Data Structures",
+          "url": "https://www.freecodecamp.org/learn/",
+          "imageUrl": "https://cdn.freecodecamp.org/platform/universal/fcc_meta_1920X1080-indigo.png",
           "author": "freeCodeCamp",
-          "durationOrPages": "6 hours video",
-          "description": "Comprehensive, zero-prior-knowledge walkthrough of modern HTML and CSS layout."
+          "durationOrPages": "Interactive curriculum",
+          "description": "Interactive browser coding challenges covering JS fundamentals, arrays, and async code.",
+          "whyRecommended": "Builds hands-on muscle memory for Stage 2 JavaScript fundamentals."
+        },
+        {
+          "id": "w-r-13",
+          "type": "course",
+          "platform": "The Odin Project",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-1",
+          "title": "The Odin Project: Full Stack Foundations",
+          "url": "https://www.theodinproject.com/",
+          "imageUrl": "https://www.theodinproject.com/assets/og-logo-2bdf3a30.png",
+          "author": "The Odin Project",
+          "durationOrPages": "Project-based curriculum",
+          "description": "Open-source full-stack curriculum teaching Git, HTML, CSS, JavaScript, and React.",
+          "whyRecommended": "Builds real portfolio projects with authentic local Git & VS Code workflows."
+        },
+        {
+          "id": "w-r-14",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-2",
+          "title": "Meta Front-End Developer Professional Certificate",
+          "url": "https://www.coursera.org/professional-certificates/meta-front-end-developer",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~meta-front-end-developer/XDP~SPECIALIZATION!~meta-front-end-developer.jpeg",
+          "author": "Meta",
+          "durationOrPages": "9-course certificate",
+          "description": "Structured program covering HTML, CSS, JavaScript, Git, and React UI development.",
+          "whyRecommended": "Industry-backed step-by-step track from web basics through React."
         },
         {
           "id": "w-r-2",
           "type": "book",
+          "platform": "Free Online Book",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-2",
           "title": "Eloquent JavaScript (4th Edition)",
           "url": "https://eloquentjavascript.net/",
+          "imageUrl": "https://eloquentjavascript.net/img/cover.jpg",
           "author": "Marijn Haverbeke",
           "durationOrPages": "472 pages (Free online)",
-          "description": "Deep, elegant journey into modern JavaScript, functional programming, and web APIs."
+          "description": "Deep, elegant journey into modern JavaScript, functional programming, and web APIs.",
+          "whyRecommended": "Sharpens mental models around functions, closures, DOM, and async programming."
+        },
+        {
+          "id": "w-r-8",
+          "type": "book",
+          "platform": "Git Docs",
+          "difficulty": "beginner",
+          "roadmapTopicId": "w-b-3",
+          "title": "Pro Git Book (Official Git Documentation)",
+          "url": "https://git-scm.com/book/en/v2",
+          "imageUrl": "https://git-scm.com/images/progit2.png",
+          "author": "Scott Chacon & Ben Straub",
+          "durationOrPages": "Official book",
+          "description": "Complete official reference on branching, merging, pull requests, and Git internals.",
+          "whyRecommended": "Definitive reference for mastering Stage 3 Git and version control workflows."
         }
       ],
       "intermediate": [
         {
           "id": "w-r-3",
           "type": "youtube",
-          "title": "React 19 Tutorial: Full Guide & Best Practices",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-1",
+          "title": "React Course - Beginner's Tutorial for React JavaScript Library",
           "url": "https://www.youtube.com/watch?v=bMknfKXIFA8",
-          "author": "Traversy Media",
-          "durationOrPages": "2.5 hours video",
-          "description": "Building modern declarative components, state, hooks, and clean UI state."
+          "author": "freeCodeCamp.org",
+          "durationOrPages": "11 hours course",
+          "description": "Building modern declarative components, state, hooks, and clean UI state.",
+          "whyRecommended": "Practical project-based coverage of React components, props, and hooks."
+        },
+        {
+          "id": "w-r-15",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-1",
+          "title": "React JS Explained In 10 Minutes",
+          "url": "https://www.youtube.com/watch?v=s2skans2dP4",
+          "author": "Dennis Ivy",
+          "durationOrPages": "10 min video",
+          "description": "Fast conceptual overview of JSX, components, props, and state.",
+          "whyRecommended": "Crisp 10-minute mental model before building React applications."
+        },
+        {
+          "id": "w-r-16",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-2",
+          "title": "Node.js Ultimate Beginner's Guide in 7 Easy Steps",
+          "url": "https://www.youtube.com/watch?v=ENrzD9HAZK4",
+          "author": "Fireship",
+          "durationOrPages": "16 min video",
+          "description": "Practical walkthrough of Node runtime, modules, async events, and Express servers.",
+          "whyRecommended": "Covers Stage 2 backend runtime fundamentals concisely."
+        },
+        {
+          "id": "w-r-9",
+          "type": "docs",
+          "platform": "React Docs",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-1",
+          "title": "React Official Documentation: Learn React",
+          "url": "https://react.dev/learn",
+          "author": "React Team",
+          "durationOrPages": "Official docs",
+          "description": "Modern hook-first official React guide covering state, effects, and architecture.",
+          "whyRecommended": "Authoritative reference for avoiding state mutation and structuring hooks cleanly."
+        },
+        {
+          "id": "w-r-10",
+          "type": "tutorial",
+          "platform": "Node.js Docs",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-2",
+          "title": "Node.js Official Learn Guides",
+          "url": "https://nodejs.org/en/learn/getting-started/introduction-to-nodejs",
+          "author": "Node.js Foundation",
+          "durationOrPages": "Official guides",
+          "description": "Official tutorials on Node.js runtime, async I/O, HTTP servers, and REST APIs.",
+          "whyRecommended": "Clean foundational backend documentation for Stage 2 Express & Node APIs."
+        },
+        {
+          "id": "w-r-17",
+          "type": "course",
+          "platform": "edX",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-2",
+          "title": "CS50's Web Programming with Python and JavaScript",
+          "url": "https://www.edx.org/learn/web-development/harvard-university-cs50-s-web-programming-with-python-and-javascript",
+          "imageUrl": "https://prod-discovery.edx-cdn.org/organization/logos/44022f13-20df-4666-9111-cede3e5dc5b6-2cc39992c67a.png",
+          "author": "HarvardX",
+          "durationOrPages": "12-week university course",
+          "description": "Deep dive into APIs, databases, scalability, security, and interactive UIs.",
+          "whyRecommended": "University-grade full-stack architecture and testing projects."
+        },
+        {
+          "id": "w-r-18",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-1",
+          "title": "Learning React: Functional Web Development with React and Redux",
+          "url": "https://openlibrary.org/works/OL19543158W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/8509332-L.jpg",
+          "author": "Alex Banks & Eve Porcello",
+          "durationOrPages": "350 pages",
+          "description": "Practical guide to functional React components, hooks, and state management.",
+          "whyRecommended": "Reinforces Stage 1 React architecture and immutable state patterns."
         },
         {
           "id": "w-r-4",
           "type": "article",
+          "platform": "ModernCSS.dev",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "w-i-1",
           "title": "Modern CSS Solutions for Old CSS Problems",
           "url": "https://moderncss.dev/",
           "author": "Stephanie Eckles",
           "durationOrPages": "Practical series",
-          "description": "Grid, flexbox, clamp(), and container queries implemented cleanly."
+          "description": "Grid, flexbox, clamp(), and container queries implemented cleanly.",
+          "whyRecommended": "Helps build responsive, maintainable layouts inside React components."
         }
       ],
       "advanced": [
         {
+          "id": "w-r-11",
+          "type": "docs",
+          "platform": "Next.js Docs",
+          "difficulty": "advanced",
+          "roadmapTopicId": "w-a-1",
+          "title": "Next.js App Router Official Documentation",
+          "url": "https://nextjs.org/docs",
+          "author": "Vercel / Next.js",
+          "durationOrPages": "Official docs",
+          "description": "Official guide to Server Components, Server Actions, caching, and streaming SSR.",
+          "whyRecommended": "Primary source for Stage 1 App Router architecture and caching."
+        },
+        {
           "id": "w-r-5",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "advanced",
+          "roadmapTopicId": "w-a-2",
           "title": "Designing Data-Intensive Applications",
           "url": "https://www.amazon.com/dp/1449373321",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/1449373321-L.jpg?default=false",
           "author": "Martin Kleppmann",
           "durationOrPages": "616 pages",
-          "description": "The master reference on distributed systems, replication, partitioning, and consistency."
+          "description": "The master reference on distributed systems, replication, partitioning, and consistency.",
+          "whyRecommended": "Elevates system design, database reliability, and backend scaling intuition."
         }
       ]
     },
@@ -1118,42 +1945,155 @@
         {
           "id": "s-r-1",
           "type": "youtube",
-          "title": "Learn Spanish in 4 Hours - Complete Beginner Course",
-          "url": "https://www.youtube.com/watch?v=DAp_v7BPvpo",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-1",
+          "title": "Learn Spanish in 3 Hours - ALL the Spanish Basics You Need",
+          "url": "https://www.youtube.com/watch?v=K6OXfhvonwg",
           "author": "SpanishPod101",
-          "durationOrPages": "4 hours video",
-          "description": "Essential vocabulary, everyday phrases, pronunciation, and dialogue practice."
+          "durationOrPages": "3 hours video",
+          "description": "Essential vocabulary, everyday phrases, pronunciation, and dialogue practice.",
+          "whyRecommended": "Builds listening comfort and pronunciation early in Stage 1."
+        },
+        {
+          "id": "s-r-6",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-1",
+          "title": "Learn Spanish in 35 minutes: 100+ everyday Spanish sentences",
+          "url": "https://www.youtube.com/watch?v=6_5FnCLLYoA",
+          "author": "Butterfly Spanish",
+          "durationOrPages": "35 min video",
+          "description": "Practical everyday spoken sentences with clear pronunciation and context.",
+          "whyRecommended": "Great daily listening and speaking drill for greetings and core questions."
+        },
+        {
+          "id": "s-r-7",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-1",
+          "title": "Basic Spanish 1: Getting Started",
+          "url": "https://www.coursera.org/learn/basic-spanish-1-getting-started",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~COURSE!~basic-spanish-1-getting-started/XDP~COURSE!~basic-spanish-1-getting-started.jpeg",
+          "author": "Universitat Politècnica de València",
+          "durationOrPages": "Online course",
+          "description": "Beginner course covering pronunciation, greetings, numbers, and basic grammar.",
+          "whyRecommended": "Structured academic pacing aligned with Stage 1–3."
+        },
+        {
+          "id": "s-r-8",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-2",
+          "title": "Learn Spanish Specialization",
+          "url": "https://www.coursera.org/specializations/learn-spanish",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~SPECIALIZATION!~learn-spanish/XDP~SPECIALIZATION!~learn-spanish.jpeg",
+          "author": "UC Davis",
+          "durationOrPages": "Specialization",
+          "description": "Comprehensive track taking learners from basic conversation to intermediate grammar.",
+          "whyRecommended": "Builds consistent speaking, listening, and grammar habits."
+        },
+        {
+          "id": "s-r-9",
+          "type": "course",
+          "platform": "Coursera",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-3",
+          "title": "Español para Principiantes (Beginner Spanish)",
+          "url": "https://www.coursera.org/learn/espanol-principiante",
+          "imageUrl": "https://s3.amazonaws.com/coursera_assets/meta_images/generated/XDP/XDP~COURSE!~espanol-principiante/XDP~COURSE!~espanol-principiante.jpeg",
+          "author": "Coursera Partner University",
+          "durationOrPages": "Online course",
+          "description": "Structured course covering everyday vocabulary, numbers, time, and present tense.",
+          "whyRecommended": "Offers structured vocabulary and conversational drills."
+        },
+        {
+          "id": "s-r-5",
+          "type": "tutorial",
+          "platform": "SpanishDict",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-2",
+          "title": "Ser vs. Estar Complete Grammar Guide",
+          "url": "https://www.spanishdict.com/guide/ser-vs-estar",
+          "author": "SpanishDict",
+          "durationOrPages": "Interactive guide",
+          "description": "Clear comparison tables, DOCTOR vs PLACE rules, and quizzes for Ser and Estar.",
+          "whyRecommended": "Directly targets the trickiest Stage 2 beginner grammar distinction."
         },
         {
           "id": "s-r-2",
           "type": "book",
+          "platform": "Open Library",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-3",
           "title": "Madrigal's Magic Key to Spanish",
-          "url": "https://www.amazon.com/dp/0385410959",
+          "url": "https://openlibrary.org/works/OL3489140W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/6608655-L.jpg",
           "author": "Margarita Madrigal",
           "durationOrPages": "496 pages",
-          "description": "Innovative method converting English cognates directly into fluent Spanish."
+          "description": "Innovative method converting English cognates directly into fluent Spanish.",
+          "whyRecommended": "Accelerates practical vocabulary and sentence construction."
+        },
+        {
+          "id": "s-r-10",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "beginner",
+          "roadmapTopicId": "s-b-2",
+          "title": "English Grammar for Students of Spanish",
+          "url": "https://openlibrary.org/works/OL1812674W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/3828669-L.jpg",
+          "author": "Emily Spinelli",
+          "durationOrPages": "200 pages",
+          "description": "Explains Spanish verb tenses, pronouns, and ser/estar by comparing with English.",
+          "whyRecommended": "Clarifies tricky grammar terminology for Stage 2 learners."
         }
       ],
       "intermediate": [
         {
           "id": "s-r-3",
           "type": "youtube",
-          "title": "Mastering Pretérito vs Imperfecto",
-          "url": "https://www.youtube.com/watch?v=3gA3z92G10U",
+          "platform": "YouTube",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "s-i-1",
+          "title": "Learn Spanish Tenses: IMPERFECTO –complete class–",
+          "url": "https://www.youtube.com/watch?v=NSA0oXIL01M",
           "author": "Butterfly Spanish",
           "durationOrPages": "32 min video",
-          "description": "Crystal-clear breakdown of how native speakers instinctively choose the past tense."
+          "description": "Crystal-clear breakdown of when and how to use the Spanish imperfect past tense.",
+          "whyRecommended": "Solves past-tense usage with natural spoken examples."
+        },
+        {
+          "id": "s-r-11",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "s-i-1",
+          "title": "Complete Spanish Grammar",
+          "url": "https://openlibrary.org/works/OL20047734W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/12695618-L.jpg",
+          "author": "Gilda Nissenberg",
+          "durationOrPages": "368 pages",
+          "description": "Comprehensive workbook covering preterite vs imperfect, object pronouns, and usage drills.",
+          "whyRecommended": "Targeted written exercises for Stage 1–2 intermediate grammar."
         }
       ],
       "advanced": [
         {
           "id": "s-r-4",
-          "type": "book",
-          "title": "Practice Makes Perfect: Spanish Subjunctive Up Close",
-          "url": "https://www.amazon.com/dp/0071492257",
-          "author": "Eric W. Vogt",
-          "durationOrPages": "192 pages",
-          "description": "Targeted exercises mastering nuanced subjunctive triggers and conditional sentences."
+          "type": "tutorial",
+          "platform": "SpanishDict",
+          "difficulty": "advanced",
+          "roadmapTopicId": "s-a-1",
+          "title": "Complete Guide to the Spanish Subjunctive",
+          "url": "https://www.spanishdict.com/guide/spanish-subjunctive",
+          "author": "SpanishDict",
+          "durationOrPages": "Interactive guide",
+          "description": "Targeted explanations and exercises mastering WEIRDO subjunctive triggers and clauses.",
+          "whyRecommended": "Provides focused drills for WEIRDO triggers and complex clauses."
         }
       ]
     },
@@ -1162,33 +2102,142 @@
         {
           "id": "t-r-1",
           "type": "youtube",
-          "title": "Modern Forehand Technique for Beginners",
-          "url": "https://www.youtube.com/watch?v=FjC3Pz7E-Y0",
-          "author": "TopSpeed Tennis",
-          "durationOrPages": "15 min video",
-          "description": "Unit turn, lag, and windshield wiper follow-through explained step-by-step."
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-2",
+          "title": "Amazing Tennis Forehand in 5 Steps",
+          "url": "https://www.youtube.com/watch?v=8V_KWh1Uoeo",
+          "author": "Top Tennis Training",
+          "durationOrPages": "12 min video",
+          "description": "Unit turn, grip, contact point, and follow-through explained step-by-step.",
+          "whyRecommended": "Visualizes unit turn and contact point mechanics for clean topspin."
+        },
+        {
+          "id": "t-r-4",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-2",
+          "title": "Seven keys to improve your footwork | TENNIS MASTERCLASS",
+          "url": "https://www.youtube.com/watch?v=BoXkdu9ozJM",
+          "author": "Patrick Mouratoglou",
+          "durationOrPages": "27 min video",
+          "description": "Masterclass on split-step timing, balance, and recovery movement.",
+          "whyRecommended": "Builds athletic split-step and court movement foundations."
+        },
+        {
+          "id": "t-r-5",
+          "type": "youtube",
+          "platform": "YouTube",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-2",
+          "title": "At Home Forehand Footwork Drills (Tennis Movement Explained)",
+          "url": "https://www.youtube.com/watch?v=S1fKtQoeBmM",
+          "author": "2MinuteTennis",
+          "durationOrPages": "10 min video",
+          "description": "Simple drills you can practice anywhere to sharpen footwork and balance.",
+          "whyRecommended": "Easy off-court drills for reinforcing Stage 1–2 footwork."
+        },
+        {
+          "id": "t-r-6",
+          "type": "course",
+          "platform": "Top Tennis Training",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-1",
+          "title": "Top Tennis Training Online Academy",
+          "url": "https://www.top-tennis-training.com/",
+          "imageUrl": "https://www.top-tennis-training.com/wp-content/uploads/2023/10/Game-Changer-4-1.png",
+          "author": "Top Tennis Training",
+          "durationOrPages": "Structured video courses",
+          "description": "Step-by-step coaching library on grips, serves, forehands, and footwork drills.",
+          "whyRecommended": "Structured progressive modules from beginner grips to serve mechanics."
+        },
+        {
+          "id": "t-r-7",
+          "type": "course",
+          "platform": "Essential Tennis",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-2",
+          "title": "Essential Tennis Stroke & Match Courses",
+          "url": "https://www.essentialtennis.com/tennis-lessons/",
+          "imageUrl": "https://www.essentialtennis.com/wp-content/uploads/2026/11/maxresdefault-86.jpg",
+          "author": "Ian Westermann",
+          "durationOrPages": "Video coaching courses",
+          "description": "Targeted video courses fixing common forehand, backhand, and serve flaws.",
+          "whyRecommended": "Practical diagnostics for cleaning up early stroke mechanics."
+        },
+        {
+          "id": "t-r-8",
+          "type": "course",
+          "platform": "USTA",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-1",
+          "title": "USTA Player Tips & Instructional Guides",
+          "url": "https://www.usta.com/en/home/improve/tips-and-instruction.html",
+          "imageUrl": "https://www.usta.com/content/dam/usta/Articles/article-primary/20200413_Generic-Tennis-6_A.jpg",
+          "author": "United States Tennis Association",
+          "durationOrPages": "Guided instruction",
+          "description": "Official USTA instruction covering grips, court positioning, and drills.",
+          "whyRecommended": "Trusted coaching fundamentals for Stage 1–3 progression."
+        },
+        {
+          "id": "t-r-9",
+          "type": "book",
+          "platform": "Open Library",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-1",
+          "title": "Vic Braden's Tennis for the Future",
+          "url": "https://openlibrary.org/works/OL1852488W",
+          "imageUrl": "https://covers.openlibrary.org/b/id/6573373-L.jpg",
+          "author": "Vic Braden",
+          "durationOrPages": "Illustrated coaching book",
+          "description": "Classic illustrated breakdown of grips, biomechanics, groundstrokes, and footwork.",
+          "whyRecommended": "Clarifies stroke biomechanics and baseline positioning."
+        },
+        {
+          "id": "t-r-3",
+          "type": "docs",
+          "platform": "ITF Tennis",
+          "difficulty": "beginner",
+          "roadmapTopicId": "t-b-1",
+          "title": "ITF Rules of Tennis (Official Guide)",
+          "url": "https://www.itftennis.com/en/about-us/governance/rules-and-regulations/",
+          "author": "International Tennis Federation",
+          "durationOrPages": "Official rules",
+          "description": "Official rules covering court dimensions, scoring, serving, and tiebreak regulations.",
+          "whyRecommended": "Authoritative rules reference for court geometry and match play."
         }
       ],
       "intermediate": [
         {
           "id": "t-r-2",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "intermediate",
+          "roadmapTopicId": "t-i-1",
           "title": "Winning Ugly: Mental Warfare in Tennis",
           "url": "https://www.amazon.com/dp/067188400X",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/067188400X-L.jpg?default=false",
           "author": "Brad Gilbert",
           "durationOrPages": "288 pages",
-          "description": "Mastering match strategy, managing momentum, and beating higher-ranked players."
+          "description": "Mastering match strategy, managing momentum, and beating higher-ranked players.",
+          "whyRecommended": "Sharpens percentage tennis and tactical adjustments mid-match."
         }
       ],
       "advanced": [
         {
           "id": "t-a-3",
           "type": "book",
+          "platform": "Amazon",
+          "difficulty": "advanced",
+          "roadmapTopicId": "t-a-1",
           "title": "The Inner Game of Tennis",
           "url": "https://www.amazon.com/dp/0679778314",
+          "imageUrl": "https://covers.openlibrary.org/b/isbn/0679778314-L.jpg?default=false",
           "author": "W. Timothy Gallwey",
           "durationOrPages": "160 pages",
-          "description": "The definitive sports psychology classic on peak performance and uninhibited focus."
+          "description": "The definitive sports psychology classic on peak performance and uninhibited focus.",
+          "whyRecommended": "Builds composure and automatic execution under match pressure."
         }
       ]
     }
@@ -1681,6 +2730,46 @@
           "explanation": "Wardlaw Directionals state that redirecting a ball down the line changes ball momentum across a shorter court and higher net. Returning crosscourt follows the natural ball trajectory over the lowest part of the net with maximum court length."
         }
       ]
+    },
+    "quantum-origami": {
+      "beginner": [
+        {
+          "id": "dyn-q-1",
+          "question": "What is the primary key to steady progression when learning Quantum Origami at the beginner level?",
+          "options": [
+            "Focusing only on speed and skipping foundational drills.",
+            "Consistent deliberate practice, immediate error feedback, and progressive overload of difficulty.",
+            "Relying purely on passive video consumption without hands-on practice.",
+            "Switching techniques every day without mastering any."
+          ],
+          "answer": 1,
+          "explanation": "Deliberate practice with fast feedback loops and gradual progressive overload is the scientifically proven way to acquire and solidify skills."
+        },
+        {
+          "id": "dyn-q-2",
+          "question": "How should a beginner practitioner of Quantum Origami handle mistakes or performance plateaus?",
+          "options": [
+            "Abandon the practice session immediately.",
+            "Break the complex movement or problem down into micro-drills to isolate and fix the root cause.",
+            "Ignore the error and hope it self-corrects over time.",
+            "Increase speed to push through blindly."
+          ],
+          "answer": 1,
+          "explanation": "Deconstructing the problem into smaller, isolated components allows targeted correction of the weak link without overwhelming your cognitive load."
+        },
+        {
+          "id": "dyn-q-3",
+          "question": "Which approach best guarantees long-term retention in Quantum Origami?",
+          "options": [
+            "Spaced repetition, retrieval practice, and active application in realistic scenarios.",
+            "Cramming 10 hours in a single night once a month.",
+            "Rereading notes without ever testing yourself.",
+            "Memorizing answers without understanding underlying principles."
+          ],
+          "answer": 0,
+          "explanation": "Cognitive science demonstrates that spaced repetition and active retrieval practice build far stronger neural pathways than massed cramming or passive review."
+        }
+      ]
     }
   },
   "userProgress": {
@@ -1715,6 +2804,702 @@
       ],
       "quizScore": 100,
       "updatedAt": "2026-11-29T17:07:43.558Z"
+    },
+    "test_user_1796140854547_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T16:00:54.547Z"
+    },
+    "guest_user_chess_beginner": {
+      "completedTopics": [],
+      "updatedAt": "2026-12-01T16:42:53.583Z"
+    },
+    "test_user_1796147238901_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T17:47:18.901Z"
+    },
+    "test_user_1796148514601_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T18:08:34.601Z"
+    },
+    "test_user_1796148585885_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T18:09:45.885Z"
+    },
+    "test_user_1796149383959_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T18:23:03.959Z"
+    },
+    "test_user_1796150477494_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T18:41:17.494Z"
+    },
+    "test_user_1796151309282_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T18:55:09.282Z"
+    },
+    "test_user_1796151379468_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T18:56:19.468Z"
+    },
+    "test_user_1796151706177_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T19:01:46.177Z"
+    },
+    "test_user_1796151796172_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T19:03:16.172Z"
+    },
+    "test_user_1796151877054_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-01T19:04:37.054Z"
+    },
+    "guest_user_web-development_beginner": {
+      "completedTopics": [
+        "w-b-1",
+        "w-b-2"
+      ],
+      "updatedAt": "2026-12-02T05:02:40.529Z"
+    },
+    "test_user_1796188184037_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-02T05:09:44.037Z"
+    },
+    "test_user_1796188653017_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-02T05:17:33.017Z"
+    },
+    "test_user_1796197509123_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-02T07:45:09.123Z"
+    },
+    "test_user_1796197804120_chess_beginner": {
+      "completedTopics": [
+        "c-b-1",
+        "c-b-2"
+      ],
+      "quizScore": 100,
+      "updatedAt": "2026-12-02T07:50:04.120Z"
     }
-  }
+  },
+  "quizSessions": {
+    "qses-mx5xnbn4-47afw": {
+      "sessionId": "qses-mx5xnbn4-47afw",
+      "userId": "guest_user",
+      "skillId": "chess",
+      "skillName": "Chess",
+      "level": "beginner",
+      "topic": "All Topics",
+      "requestedDifficulty": "adaptive",
+      "effectiveDifficulty": "medium",
+      "difficultyReason": "Baseline adaptive calibration (no prior quiz attempts recorded).",
+      "focus": "comprehensive",
+      "durationMinutes": 10,
+      "quizTitle": "Chess Fundamentals: Rules, Tactics, Openings & Checkmates",
+      "source": "gemini:gemini-flash-lite-latest",
+      "createdAt": "2026-12-02T09:37:53.584Z",
+      "questions": [
+        {
+          "id": "dynq-mx5xnbn3-0-3yho",
+          "type": "true_false",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "True or False: An en passant capture can only be executed immediately on the very next turn after the opponent's pawn moves two squares forward from its starting position.",
+          "hint": "Think about the temporal window required for this specific pawn capture right after a two-square advance.",
+          "explanation": "True. En passant ('in passing') is a temporary right. If the player does not capture the pawn on the exact next turn after it moves two squares forward, that right is permanently lost.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dynq-mx5xnbn4-1-7igb",
+          "type": "multiple_select",
+          "topicId": "c-b-2",
+          "topicTitle": "Core Tactical Motifs (Forks, Pins & Skewers)",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Which of the following pieces are capable of executing a fork (attacking two or more pieces simultaneously)? (Select all that apply)",
+          "hint": "Consider if any chess piece is inherently restricted from attacking multiple targets when jumping, stepping, or sliding.",
+          "explanation": "All pieces in chess—including pawns, knights, bishops, rooks, and queens—can execute a fork because any piece can attack multiple enemy targets at once if positioned correctly.",
+          "options": [
+            "Knight",
+            "Pawn",
+            "Bishop",
+            "Queen",
+            "Rook"
+          ],
+          "correctIndices": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "id": "dynq-mx5xnbn4-2-oyz2",
+          "type": "single_choice",
+          "topicId": "c-b-3",
+          "topicTitle": "Opening Principles: Control the Center",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "According to fundamental opening principles, which of the following describes the most efficient and sound strategy for the first few moves?",
+          "hint": "Focus on harmonious development, central dominance, and protecting your monarch before initiating early attacks.",
+          "explanation": "The core tenets of opening play are controlling the center (with pawns/pieces), rapid development of minor pieces (knights before bishops usually), and getting the king to safety via castling.",
+          "options": [
+            "Move the Queen out early to attack the opponent's pawns directly.",
+            "Repeatedly move the same knight to confuse the opponent.",
+            "Control central squares, develop minor pieces (knights and bishops), and secure king safety.",
+            "Push all rook pawns forward to create escape squares for your pieces."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "dynq-mx5xnbn4-3-wist",
+          "type": "scenario",
+          "topicId": "c-b-4",
+          "topicTitle": "Basic Checkmating Patterns",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "What is the standard, reliable procedural method used to deliver checkmate against the lone king with a Rook and King?",
+          "hint": "Think about restricting the enemy king's territory step-by-step toward the perimeter using your own king as a barrier.",
+          "explanation": "The Rook and King checkmate requires restricting the enemy king's movement to the outer ranks or files of the board (the 'box' technique), using your own king to restrict and support, and delivering checkmate on the edge.",
+          "scenarioContext": "You have successfully traded down into an endgame where you possess a single Rook and your King against a lone enemy King on an open board.",
+          "options": [
+            "Drive the enemy king to the edge of the board using your king and rook, then use the 'box-in' method culminating in a ladder-style rank or file checkmate.",
+            "Chase the enemy king randomly around the center of the board with your rook until it accidentally stumbles into checkmate.",
+            "Abandon your rook and try to checkmate solely using opposition with your king.",
+            "Place your rook directly adjacent and diagonal to the enemy king to deliver an instant smothered mate."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dynq-mx5xnbn4-4-4tol",
+          "type": "match_following",
+          "topicId": "c-b-2",
+          "topicTitle": "Core Tactical Motifs (Forks, Pins & Skewers)",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Match each tactical motif with its correct definition or characteristic.",
+          "hint": "Distinguish between the target of the attack (King vs. other pieces) and whether the attack is direct (skewer) or blocking movement (pin).",
+          "explanation": "Forks attack multiple targets; absolute pins involve the king; skewers attack a high-value piece forcing it to move and exposing something behind it; relative pins involve valuable pieces other than the king.",
+          "pairs": [
+            {
+              "id": "pair-1",
+              "left": "Fork",
+              "right": "A single piece simultaneously attacks two or more enemy pieces."
+            },
+            {
+              "id": "pair-2",
+              "left": "Absolute Pin",
+              "right": "A piece cannot move because doing so would expose its own King to check."
+            },
+            {
+              "id": "pair-3",
+              "left": "Skewer",
+              "right": "A valuable piece is attacked and forced to move, exposing a less valuable piece behind it."
+            },
+            {
+              "id": "pair-4",
+              "left": "Relative Pin",
+              "right": "A piece is pinned to a valuable piece other than the King, such as the Queen."
+            }
+          ],
+          "leftItems": [
+            {
+              "id": "pair-1",
+              "text": "Fork"
+            },
+            {
+              "id": "pair-2",
+              "text": "Absolute Pin"
+            },
+            {
+              "id": "pair-3",
+              "text": "Skewer"
+            },
+            {
+              "id": "pair-4",
+              "text": "Relative Pin"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "pair-3",
+              "text": "A valuable piece is attacked and forced to move, exposing a less valuable piece behind it."
+            },
+            {
+              "id": "pair-4",
+              "text": "A piece is pinned to a valuable piece other than the King, such as the Queen."
+            },
+            {
+              "id": "pair-2",
+              "text": "A piece cannot move because doing so would expose its own King to check."
+            },
+            {
+              "id": "pair-1",
+              "text": "A single piece simultaneously attacks two or more enemy pieces."
+            }
+          ],
+          "correctMatches": {
+            "pair-1": "pair-1",
+            "pair-2": "pair-2",
+            "pair-3": "pair-3",
+            "pair-4": "pair-4"
+          }
+        }
+      ]
+    },
+    "qses-mx5yd2kr-lln5k": {
+      "sessionId": "qses-mx5yd2kr-lln5k",
+      "userId": "guest_user",
+      "skillId": "chess",
+      "skillName": "Chess",
+      "level": "beginner",
+      "topic": "Piece Movements and Special Rules",
+      "requestedDifficulty": "adaptive",
+      "effectiveDifficulty": "medium",
+      "difficultyReason": "Baseline adaptive calibration (no prior quiz attempts recorded).",
+      "focus": "comprehensive",
+      "durationMinutes": 10,
+      "quizTitle": "Chess Fundamentals: Piece Movements and Special Rules",
+      "source": "gemini:gemini-flash-lite-latest",
+      "createdAt": "2026-12-02T09:57:54.891Z",
+      "questions": [
+        {
+          "id": "dynq-mx5yd2kq-0-eien",
+          "type": "single_choice",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Which of the following conditions must be met in order to legally perform a kingside castling move?",
+          "hint": "Think about the starting status of the pieces involved and the path connecting them.",
+          "explanation": "Castling is a special move involving the king and one rook. It requires that neither the king nor that specific rook has moved yet, the path between them is completely empty, and the king is not in check, nor does it pass through or land on a square attacked by an enemy piece.",
+          "options": [
+            "The king has already moved once earlier in the game, but the rook has not.",
+            "There are enemy pieces occupying the squares between the king and the rook.",
+            "Neither the king nor the chosen rook has moved previously, and no pieces lie between them.",
+            "The king is currently in check, and castling will land it on a safe square."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "dynq-mx5yd2kq-1-5v32",
+          "type": "multiple_select",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Which of the following statements regarding pawn movement and captures are correct? (Select all that apply)",
+          "hint": "Remember that pawns never move backward, and their capture method differs from their standard non-capturing step.",
+          "explanation": "Pawns move straight forward one square (or two on their initial move) but capture one square diagonally. They can never move or capture backward. Upon reaching the final rank, they immediately promote to another piece (excluding king).",
+          "options": [
+            "A pawn captures one square diagonally forward, even though it moves straight forward.",
+            "On its very first move, a pawn has the option to advance either one or two squares straight forward.",
+            "Pawns are allowed to move and capture backward along the file.",
+            "When a pawn reaches the opposite end of the board, it must be promoted to a queen, rook, bishop, or knight.",
+            "A pawn can capture an adjacent enemy pawn diagonally behind it."
+          ],
+          "correctIndices": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "dynq-mx5yd2kq-2-ij4s",
+          "type": "true_false",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "En passant is a special capture rule where a pawn can capture an enemy pawn that has just advanced two squares from its starting position, as if it had only moved one square.",
+          "hint": "Consider what happens immediately after an opponent plays a two-square pawn leap past your pawn.",
+          "explanation": "True. The en passant ('in passing') rule allows a pawn that attacks the square through which an enemy pawn passed when making a two-square advance to capture that enemy pawn as if it had moved only one square.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dynq-mx5yd2kr-3-o50g",
+          "type": "fill_blank",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "The _____ is the only piece on the chessboard that is permitted to jump over other pieces during its normal movement.",
+          "hint": "This piece moves in an 'L'-shape pattern.",
+          "explanation": "The knight is unique because it can leap over friendly and enemy pieces alike. Its movement consists of moving two squares in one cardinal direction and one square perpendicular to that, forming an L-shape.",
+          "acceptedAnswers": [
+            "knight",
+            "Knight"
+          ],
+          "expectedAnswer": "knight"
+        },
+        {
+          "id": "dynq-mx5yd2kr-4-bnuu",
+          "type": "scenario",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Is Black's attempted en passant capture legal in this specific scenario, and why?",
+          "hint": "Check whether White's pawn move from d2 to d4 qualifies as a two-square step, and whether Black's pawn is positioned correctly on the fifth rank to capture it.",
+          "explanation": "White moved their pawn from d2 to d4 (a two-square advance). If Black has a pawn on e4 (which is on the 5th rank for Black/4th rank relative to White? Wait, e4 is the 4th rank. For Black to play en passant on a d4 pawn, Black's pawn must be on e4, and White must have played d2-d4, making it adjacent on the same rank. Wait, e4 is rank 4. If White played d2-d4, the white pawn is on d4. Black's pawn on e4 is on rank 4. Thus, Black can indeed capture en passant to d3!). Let's ensure the option aligns properly: actually, Black's pawn on e4 can capture d4 en passant to d3 because White moved d2-d4 passing d3, and e4 is adjacent to d4 on the 4th rank. Wait, let's verify standard notation: White d2-d4, Black e7-e5 is standard. If White plays d2-d4, Black's pawn is on e4 (meaning Black played e7-e5 then e5-e4? No, e5 is rank 5. If Black pawn is on e5 and White plays d2-d4, then Black pawn on e5 can capture d4 en passant to d3). Let's review the prompt: 'Black's pawn on e4'. If Black's pawn is on e4, it's on rank 4. White's pawn moved d2-d4, landing on d4 (rank 4). They are on the same rank, so en passant applies! Therefore, it IS legal. Let's check the options to ensure a coherent single choice.",
+          "scenarioContext": "White has just advanced their pawn from d2 to d4. Black's pawn on e4 is positioned directly adjacent on the fifth rank. Black immediately decides to move their e4-pawn diagonally downward to d3, claiming they are capturing the d4-pawn en passant.",
+          "options": [
+            "Yes, because the white pawn is adjacent to Black's pawn on the d-file.",
+            "No, because en passant can only occur when a pawn makes a two-square leap from its starting rank, and White moved their pawn from d2 to d4 (not d7 to d5 for Black, or equivalent). Wait, check the direction: White moved d2-d4, so Black's pawn can capture it if Black's pawn is on e4. Let's re-evaluate.",
+            "Yes, because any pawn movement adjacent to an enemy pawn allows en passant.",
+            "No, because pawns cannot capture diagonally backward."
+          ],
+          "answer": 1
+        }
+      ]
+    },
+    "qses-mx5ye4k0-zw6nx": {
+      "sessionId": "qses-mx5ye4k0-zw6nx",
+      "userId": "guest_user",
+      "skillId": "chess",
+      "skillName": "Chess",
+      "level": "beginner",
+      "topic": "Piece Movements and Special Rules",
+      "requestedDifficulty": "adaptive",
+      "effectiveDifficulty": "medium",
+      "difficultyReason": "Baseline adaptive calibration (no prior quiz attempts recorded).",
+      "focus": "comprehensive",
+      "durationMinutes": 10,
+      "quizTitle": "Chess Fundamentals: Piece Movements and Special Rules",
+      "source": "gemini:gemini-flash-lite-latest",
+      "createdAt": "2026-12-02T09:58:44.112Z",
+      "questions": [
+        {
+          "id": "dynq-mx5ye4jz-0-hqrm",
+          "type": "single_choice",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Which of the following conditions must be met in order to legally perform a kingside or queenside castling move?",
+          "hint": "Think about the state of the pieces involved and the path between them before the move.",
+          "explanation": "Castling requires that neither the king nor the specific rook has moved, the path between them is clear of pieces, the king is not currently in check, and the king does not pass through or land on any square attacked by an enemy piece.",
+          "options": [
+            "The king has already moved earlier in the game, but the rook has not.",
+            "There are enemy pieces directly attacking the squares the king passes through.",
+            "Neither the king nor the chosen rook has moved yet, and all squares between them are unoccupied.",
+            "The rook participating in the castling move is currently under check."
+          ],
+          "answer": 2
+        },
+        {
+          "id": "dynq-mx5ye4jz-1-zng9",
+          "type": "multiple_select",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Which of the following statements about pawn movement and special rules are correct? (Select all that apply)",
+          "hint": "Consider how pawns move normally, how they capture, and what happens when they cross the entire board.",
+          "explanation": "Pawns move straight ahead one square (or two from their starting rank) and capture diagonally one square. En passant allows capturing an adjacent enemy pawn that moved two squares as if it had only moved one. Pawns must promote upon reaching the final rank, and they can never move or capture backwards.",
+          "options": [
+            "A pawn on its starting square can choose to move forward either one or two squares.",
+            "Pawns capture diagonally one square forward, which is different from how they move straight ahead.",
+            "En passant is a special capture rule where a pawn can capture an opponent's pawn that just moved two squares, landing on the square the opponent's pawn skipped.",
+            "When a pawn reaches the furthest rank from its starting position, it must remain a pawn and cannot be promoted.",
+            "A pawn can capture backwards if an enemy piece is directly behind it on an adjacent file."
+          ],
+          "correctIndices": [
+            0,
+            1,
+            2
+          ]
+        },
+        {
+          "id": "dynq-mx5ye4k0-2-0cop",
+          "type": "true_false",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "True or False: When a pawn promotes upon reaching the eighth rank, it is restricted to choosing only a Queen or a Rook.",
+          "hint": "Think about the full range of minor and major pieces available for promotion.",
+          "explanation": "False. Upon reaching the final rank, a pawn can be promoted to a Queen, Rook, Bishop, or Knight of the same color, regardless of whether any of those pieces have already been captured.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1
+        },
+        {
+          "id": "dynq-mx5ye4k0-3-z0xw",
+          "type": "fill_blank",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "The unique chess rule that allows a pawn to capture an enemy pawn that has just advanced two squares from its starting position, as if it had only moved one square, is called _____.",
+          "hint": "This French term translates literally to 'in passing'.",
+          "explanation": "The term 'en passant' means 'in passing' in French and describes the specific temporary capture right granted to a pawn when an enemy pawn bypasses its attacking square with a two-square initial move.",
+          "acceptedAnswers": [
+            "en passant",
+            "En passant"
+          ],
+          "expectedAnswer": "en passant"
+        },
+        {
+          "id": "dynq-mx5ye4k0-4-jfh4",
+          "type": "scenario",
+          "topicId": "c-b-1",
+          "topicTitle": "Piece Movements and Special Rules",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "What special rule or tactical capture mechanism did White just execute on the f6 square?",
+          "hint": "Look at the starting square of Black's pawn and how many squares it moved on its very first turn.",
+          "explanation": "When Black played f7-f5, the pawn moved two squares from its starting rank, landing adjacent to White's e4 pawn. White was entitled to capture it diagonally on f6 immediately on the next turn using the en passant rule.",
+          "scenarioContext": "White plays their e-pawn from e2 to e4. Black responds by moving their f-pawn from f7 to f5 (the Dutch Defense setup). White responds by playing exf6 (capturing the f-pawn diagonally).",
+          "options": [
+            "Castling kingside",
+            "Pawn promotion",
+            "En passant capture",
+            "An illegal move because pawns cannot capture diagonally"
+          ],
+          "answer": 2
+        }
+      ]
+    },
+    "qses-mx5yliqb-1hmfo": {
+      "sessionId": "qses-mx5yliqb-1hmfo",
+      "userId": "guest_user",
+      "skillId": "chess",
+      "skillName": "Chess",
+      "level": "advanced",
+      "topic": "All Topics",
+      "requestedDifficulty": "adaptive",
+      "effectiveDifficulty": "medium",
+      "difficultyReason": "Baseline adaptive calibration (no prior quiz attempts recorded).",
+      "focus": "comprehensive",
+      "durationMinutes": 10,
+      "quizTitle": "Advanced Strategic Prophylaxis, Endgames, and Calculation Mastery",
+      "source": "gemini:gemini-3.8-flash",
+      "createdAt": "2026-12-02T10:04:29.075Z",
+      "questions": [
+        {
+          "id": "dynq-mx5yliqa-0-dcfm",
+          "type": "single_choice",
+          "topicId": "c-a-1",
+          "topicTitle": "Positional Prophylaxis and Restriction",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "In a closed or semi-closed strategic structure, what is the core qualitative difference between an active prophylactic move and a purely passive defensive move?",
+          "hint": "Think about how grandmasters like Karpov or Petrosian neutralized their opponent's dynamism while maintaining control over the direction of the game.",
+          "explanation": "Active prophylaxis neutralizes the opponent's intended plan or pawn levers before they can materialize, but does so while coordinating one's own army or advancing a constructive initiative. In contrast, passive defense merely reacts to an existing threat, often leaving the defender's pieces cramped and reactive.",
+          "options": [
+            "Active prophylaxis prevents opponent counterplay while harmonizing pieces or furthering one's strategic initiative, whereas passive defense merely parries direct threats without a forward plan.",
+            "Active prophylaxis requires sacrificing positional structure to seize the initiative, whereas passive defense strictly aims to liquidate pieces into an equal endgame.",
+            "Active prophylaxis is employed strictly on the wing to restrict pawn breaks, whereas passive defense operates exclusively along central files.",
+            "Active prophylaxis must only be considered when the player is in severe time pressure or facing imminent zugzwang."
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dynq-mx5yliqa-1-r0d1",
+          "type": "scenario",
+          "topicId": "c-a-2",
+          "topicTitle": "Complex Endgames & The Principle of Two Weaknesses",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "According to the Principle of Two Weaknesses, what is the optimal path for White to convert this endgame?",
+          "hint": "A single weakness can often be adequately defended; forcing the defender to shuttle between distant sectors causes their defensive cohesion to break.",
+          "explanation": "When an opponent successfully fortifies a primary weakness (here, the c7 pawn), the attacking side applies the Principle of Two Weaknesses by creating a second target on the opposite side of the board (the kingside). Black's pieces lack the mobility to defend both fronts simultaneously, inevitably leading to a decisive breakthrough.",
+          "scenarioContext": "White has achieved a dominant rook on the seventh rank in a rook endgame, pinning Black's rook and king to the defense of a backward pawn on c7. Black's defensive setup is solid on the queenside, and White cannot force direct progress through c7 alone.",
+          "options": [
+            "Trade rooks on c7 immediately to enter a king-and-pawn endgame.",
+            "Advance the kingside pawns (e.g., h4-g4-h5) to open a second front and overstretch Black's defensive forces.",
+            "Reposition the rook back to the first rank to passively defend White's own queenside pawns.",
+            "Maintain the status quo and repeat rook checks along the seventh rank to secure a draw."
+          ],
+          "answer": 1
+        },
+        {
+          "id": "dynq-mx5yliqa-2-odry",
+          "type": "multiple_select",
+          "topicId": "c-a-3",
+          "topicTitle": "Deep Calculation & Candidate Move Pruning",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Which of the following calculation techniques and habits are recommended by elite trainers (such as Kotov and Dvoretsky) to eliminate blind spots and calculate sharply? (Select all that apply)",
+          "hint": "Focus on disciplined habits that broaden your search horizon and prevent confirmation bias or tactical oversights.",
+          "explanation": "Disciplined calculation requires identifying all candidate moves first (Alexander Kotov), systematically evaluating forcing moves (checks, captures, threats), and performing a final blunder check before physical execution (Blumenfeld's Rule). Diving immediately down a single pet line or assuming opponent passivity leads to severe confirmation bias and calculation errors.",
+          "options": [
+            "Formulating a broad, comprehensive list of candidate moves before calculating deep branching lines.",
+            "Applying 'Blumenfeld's Rule' (a final blunder check from the opponent's perspective before making the move).",
+            "Calculating your preferred intuitive move exclusively to a depth of 8 ply before examining alternative candidates.",
+            "Systematically examining forcing moves (checks, captures, and direct threats) at every decision node.",
+            "Assuming your opponent will play the most passive response in each branch to conserve mental energy."
+          ],
+          "correctIndices": [
+            0,
+            1,
+            3
+          ]
+        },
+        {
+          "id": "dynq-mx5yliqa-3-pyuv",
+          "type": "fill_blank",
+          "topicId": "c-a-1",
+          "topicTitle": "Positional Prophylaxis and Restriction",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Coined by Aron Nimzowitsch, the strategic technique of placing multiple pieces to defend a vital pawn or square—thereby freeing those defenders to pivot dynamically while suppressing enemy counterplay—is known as _____ .",
+          "hint": "This term refers to assigning more defensive resources to a critical strongpoint than is strictly necessary to parry immediate attacks.",
+          "explanation": "Overprotection is a foundational concept introduced by Nimzowitsch in 'My System'. By overprotecting a key central point or outpost, the pieces defending it remain secure, gain positional stability, and obtain maximum freedom to redeploy without exposing the strongpoint to tactical collapse.",
+          "acceptedAnswers": [
+            "overprotection",
+            "Overprotection",
+            "over-protection",
+            "Over-protection"
+          ],
+          "expectedAnswer": "overprotection"
+        },
+        {
+          "id": "dynq-mx5yliqa-4-r8lx",
+          "type": "match_following",
+          "topicId": "c-a-2",
+          "topicTitle": "Complex Endgames & The Principle of Two Weaknesses",
+          "difficulty": "medium",
+          "focus": "comprehensive",
+          "question": "Match each advanced chess calculation and endgame concept on the left with its correct defining mechanism on the right:",
+          "hint": "Pair each technical term with the specific process or geometric maneuvering pattern it relies upon.",
+          "explanation": "The Principle of Two Weaknesses exploits the opponent's lack of lateral agility across both wings. Triangulation intentionally burns a tempo to induce zugzwang. The Kotov Tree provides a systematic framework for structured branch calculation without endless backtracking. Blumenfeld's Rule is the crucial last-second prophylactic blunder check.",
+          "pairs": [
+            {
+              "id": "pair-1",
+              "left": "Principle of Two Weaknesses",
+              "right": "Overstretching the opponent's defensive pieces across opposing wings until their coordination collapses"
+            },
+            {
+              "id": "pair-2",
+              "left": "Triangulation",
+              "right": "Maneuvering a piece (often the king) along a three-square geometric path to lose a tempo and transfer move obligation"
+            },
+            {
+              "id": "pair-3",
+              "left": "Kotov Tree of Analysis",
+              "right": "Structured identification of initial candidate moves followed by disciplined, non-cyclical branch evaluation"
+            },
+            {
+              "id": "pair-4",
+              "left": "Blumenfeld's Rule",
+              "right": "Pausing right before executing a calculated move to inspect the board objectively for opponent refutations"
+            }
+          ],
+          "leftItems": [
+            {
+              "id": "pair-1",
+              "text": "Principle of Two Weaknesses"
+            },
+            {
+              "id": "pair-2",
+              "text": "Triangulation"
+            },
+            {
+              "id": "pair-3",
+              "text": "Kotov Tree of Analysis"
+            },
+            {
+              "id": "pair-4",
+              "text": "Blumenfeld's Rule"
+            }
+          ],
+          "rightItems": [
+            {
+              "id": "pair-3",
+              "text": "Structured identification of initial candidate moves followed by disciplined, non-cyclical branch evaluation"
+            },
+            {
+              "id": "pair-4",
+              "text": "Pausing right before executing a calculated move to inspect the board objectively for opponent refutations"
+            },
+            {
+              "id": "pair-2",
+              "text": "Maneuvering a piece (often the king) along a three-square geometric path to lose a tempo and transfer move obligation"
+            },
+            {
+              "id": "pair-1",
+              "text": "Overstretching the opponent's defensive pieces across opposing wings until their coordination collapses"
+            }
+          ],
+          "correctMatches": {
+            "pair-1": "pair-1",
+            "pair-2": "pair-2",
+            "pair-3": "pair-3",
+            "pair-4": "pair-4"
+          }
+        }
+      ]
+    }
+  },
+  "quizAttempts": []
 }

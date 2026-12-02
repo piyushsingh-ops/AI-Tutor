@@ -102,6 +102,9 @@ html[data-theme="light"] .hover\:text-white:hover {
 
 html[data-theme="light"] .bg-slate-700 .text-white,
 html[data-theme="light"] .bg-slate-700.text-white,
+html[data-theme="light"] .bg-black\/70.text-white,
+html[data-theme="light"] .bg-black\/75.text-white,
+html[data-theme="light"] .bg-black\/65.text-white,
 html[data-theme="light"] .bg-accent .text-white,
 html[data-theme="light"] .bg-accent.text-white {
   color: #ffffff;
@@ -131,6 +134,14 @@ html[data-theme="light"] .text-slate-400 {
 
 html[data-theme="light"] .text-slate-500 {
   color: #64748b;
+}
+
+html[data-theme="light"] .text-slate-800 {
+  color: #e2e8f0;
+}
+
+html[data-theme="light"] .bg-slate-800\/60 {
+  background-color: #e2e8f0;
 }
 
 html[data-theme="light"] .placeholder\:text-slate-500::placeholder {
@@ -210,4 +221,647 @@ html[data-theme="light"] .bg-amber-950\/30 {
 
 html[data-theme="light"] .text-amber-200 {
   color: #92400e;
+}
+
+/* ---------- Nomad Theme Support ---------- */
+html[data-theme="nomad"] {
+  --color-primary: #FFFFE3;
+  --color-surface: #FFFFE3;
+  --color-accent: #6D8196;
+  color-scheme: light;
+}
+
+html[data-theme="nomad"] body {
+  color: #1B2836;
+  background-color: #FFFFE3;
+}
+
+html[data-theme="nomad"] body::before {
+  background: linear-gradient(to bottom, rgba(255, 255, 227, 0.90), rgba(255, 255, 227, 0.82));
+}
+
+html[data-theme="nomad"] :focus-visible {
+  --tw-ring-color: #3D5063;
+  --tw-ring-offset-color: #FFFFE3;
+}
+
+html[data-theme="nomad"] ::-webkit-scrollbar-track {
+  background: #F0F0D2;
+}
+
+html[data-theme="nomad"] ::-webkit-scrollbar-thumb {
+  background: rgba(109, 129, 150, 0.55);
+}
+
+html[data-theme="nomad"] ::-webkit-scrollbar-thumb:hover {
+  background: #6D8196;
+}
+
+/* Main canvas wrappers */
+html[data-theme="nomad"] .bg-surface\/85 {
+  background-color: rgba(255, 255, 227, 0.85);
+}
+
+html[data-theme="nomad"] .bg-surface\/60 {
+  background-color: rgba(255, 255, 227, 0.92);
+}
+
+html[data-theme="nomad"] hr {
+  border-color: rgba(109, 129, 150, 0.28);
+}
+
+/* Default typography & borders on #FFFFE3 main canvas */
+html[data-theme="nomad"] :where(.text-white, .text-slate-100, .hover\:text-white:hover) {
+  color: #1B2836;
+}
+
+html[data-theme="nomad"] :where(.text-slate-200) {
+  color: #243445;
+}
+
+html[data-theme="nomad"] :where(.text-slate-300) {
+  color: #354759;
+}
+
+html[data-theme="nomad"] :where(.text-slate-400) {
+  color: #475A6E;
+}
+
+html[data-theme="nomad"] :where(.text-slate-500, .text-slate-600) {
+  color: #55697D;
+}
+
+html[data-theme="nomad"] :where(.text-accent, .hover\:text-accent:hover, .group:hover .group-hover\:text-accent) {
+  color: #43576B;
+}
+
+html[data-theme="nomad"] .from-accent.via-emerald-300.to-teal-200 {
+  background-image: linear-gradient(to right, #6D8196, #4A5E73, #2E4053);
+}
+
+html[data-theme="nomad"] :where(
+  .border-slate-900,
+  .border-slate-800,
+  .border-slate-800\/80,
+  .border-slate-800\/70,
+  .border-slate-800\/60,
+  .border-slate-800\/40,
+  .border-slate-800\/30,
+  .border-slate-700,
+  .border-slate-700\/80,
+  .border-slate-700\/60,
+  .border-slate-700\/50
+) {
+  border-color: rgba(109, 129, 150, 0.3);
+}
+
+/* Soft tinted highlights on #FFFFE3 */
+html[data-theme="nomad"] :where(.bg-accent\/10, .bg-accent\/5) {
+  background-color: rgba(109, 129, 150, 0.14);
+}
+
+html[data-theme="nomad"] header :where(nav a.text-slate-300, button.text-slate-300):hover {
+  background-color: rgba(109, 129, 150, 0.16);
+  color: #1B2836;
+}
+
+/* Unselected category filter pills on #FFFFE3 */
+html[data-theme="nomad"] :where(button.bg-surface, button.rounded-full.bg-\[\#14141a\]) {
+  background-color: rgba(109, 129, 150, 0.14);
+  color: #263646;
+  border-color: rgba(109, 129, 150, 0.42);
+}
+
+html[data-theme="nomad"] :where(button.bg-surface, button.rounded-full.bg-\[\#14141a\]):hover {
+  background-color: rgba(109, 129, 150, 0.25);
+  color: #1B2836;
+  border-color: #6D8196;
+}
+
+/* Standalone #6D8196 buttons & badges on #FFFFE3 */
+html[data-theme="nomad"] :where(.bg-accent:not(.h-1), button.bg-accent, a.bg-accent) {
+  background-color: #6D8196;
+  color: #FFFFE3;
+  border-color: #596D82;
+}
+
+html[data-theme="nomad"] :where(.bg-accent.text-primary, .bg-accent .text-primary, .bg-accent.text-white, .bg-accent .text-white) {
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] :where(button.bg-accent, a.bg-accent, .hover\:bg-emerald-400):hover {
+  background-color: #5B6F84;
+  color: #FFFFFF;
+}
+
+/* Primary Cards, Boxes, Containers & Sidebar (#6D8196) */
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .bg-slate-900,
+  .bg-slate-800,
+  .bg-slate-700,
+  div.bg-primary\/95 .p-1\.5.bg-primary.rounded-2xl,
+  .lg\:col-span-5 > .bg-primary\/80,
+  .lg\:col-span-7 > .bg-primary\/60
+) {
+  background-color: #6D8196;
+  border-color: rgba(54, 72, 90, 0.35);
+  color: #FFFFE3;
+}
+
+/* Selected syllabus topic card on RoadmapPage */
+html[data-theme="nomad"] .lg\:col-span-5 > div.border-accent[class*="bg-[#1e1e26]"] {
+  background-color: #55697E;
+  border-color: #2A3A4B;
+  border-width: 2px;
+  box-shadow: 0 8px 20px rgba(66, 84, 102, 0.25);
+}
+
+/* Hover feedback on clickable #6D8196 cards */
+html[data-theme="nomad"] :where(
+  div.group.bg-\[\#14141a\],
+  button.group.bg-\[\#14141a\],
+  a.bg-\[\#14141a\],
+  .hover\:bg-\[\#181820\],
+  .hover\:bg-\[\#1e1e26\],
+  div[class*="bg-[#1e1e26]"].hover\:border-accent\/60,
+  div[class*="bg-[#1e1e26]"].hover\:border-accent\/40,
+  .lg\:col-span-5 > .bg-primary\/80
+):hover {
+  background-color: #5E7287;
+  border-color: rgba(42, 57, 72, 0.55);
+}
+
+/* Focus ring inside #6D8196 containers */
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70
+) :focus-visible {
+  --tw-ring-color: #FFFFE3;
+  --tw-ring-offset-color: #6D8196;
+}
+
+/* Contrasting text, icons, and hairlines inside #6D8196 containers */
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .bg-slate-900,
+  .bg-slate-800,
+  .bg-slate-700,
+  div.bg-primary\/95 .p-1\.5.bg-primary.rounded-2xl,
+  .lg\:col-span-5 > .bg-primary\/80,
+  .lg\:col-span-7 > .bg-primary\/60
+) :where(.text-white, .text-slate-100, .hover\:text-white:hover, .group:hover .group-hover\:text-white) {
+  color: #FFFFFF;
+}
+
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .bg-slate-900,
+  .bg-slate-800,
+  .bg-slate-700,
+  div.bg-primary\/95 .p-1\.5.bg-primary.rounded-2xl,
+  .lg\:col-span-5 > .bg-primary\/80,
+  .lg\:col-span-7 > .bg-primary\/60
+) :where(.text-slate-200, .hover\:text-slate-200:hover, .text-accent, .text-accent\/60, .text-accent\/70, .hover\:text-accent:hover, .group:hover .group-hover\:text-accent, .text-primary, .text-primary\/80) {
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .bg-slate-900,
+  .bg-slate-800,
+  .bg-slate-700,
+  div.bg-primary\/95 .p-1\.5.bg-primary.rounded-2xl,
+  .lg\:col-span-5 > .bg-primary\/80,
+  .lg\:col-span-7 > .bg-primary\/60
+) :where(.text-slate-300, .hover\:text-slate-300:hover) {
+  color: #F5F6DC;
+}
+
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .bg-slate-900,
+  .bg-slate-800,
+  .bg-slate-700,
+  div.bg-primary\/95 .p-1\.5.bg-primary.rounded-2xl,
+  .lg\:col-span-5 > .bg-primary\/80,
+  .lg\:col-span-7 > .bg-primary\/60
+) :where(.text-slate-400, .text-slate-500, .text-slate-600) {
+  color: rgba(255, 255, 227, 0.86);
+}
+
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  div.bg-primary\/95 .p-1\.5.bg-primary.rounded-2xl,
+  .lg\:col-span-5 > .bg-primary\/80,
+  .lg\:col-span-7 > .bg-primary\/60
+) :where([class*="border-slate-"], .border-accent\/20, .border-accent\/25, .border-accent\/30) {
+  border-color: rgba(255, 255, 227, 0.24);
+}
+
+html[data-theme="nomad"] :where([class*="bg-[#1e1e26]"], .bg-primary\/80) .border-slate-600 {
+  border-color: rgba(255, 255, 227, 0.48);
+}
+
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .lg\:col-span-5 > .bg-primary\/80
+) :where(.hover\:border-accent\/40, .hover\:border-accent\/50, .hover\:border-accent\/60):hover {
+  border-color: rgba(255, 255, 227, 0.6);
+}
+
+html[data-theme="nomad"] :where(aside, .bg-primary\/95) :where(.hover\:bg-slate-800\/30, .hover\:bg-slate-900\/50):hover {
+  background-color: rgba(255, 255, 227, 0.14);
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) .text-red-400 {
+  color: #FFD6D6;
+}
+
+/* Preserve white badge containers & dark fallback icons */
+html[data-theme="nomad"] .bg-white {
+  background-color: #FFFFFF;
+}
+
+html[data-theme="nomad"] .bg-white.rounded-full {
+  background-color: #FFFFFF;
+  border-color: rgba(255, 255, 227, 0.55);
+}
+
+html[data-theme="nomad"] .bg-white.rounded-full .text-slate-700 {
+  color: #334155;
+}
+
+/* Nested sub-cards, inset boxes, bars, & secondary buttons inside #6D8196 containers */
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70,
+  .lg\:col-span-5 > .bg-primary\/80
+) :where(
+  .bg-primary,
+  .bg-primary\/95,
+  .bg-primary\/90,
+  .bg-primary\/80,
+  .bg-primary\/70,
+  .bg-primary\/60,
+  .bg-primary\/40,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-accent\/10,
+  .bg-accent\/15
+) {
+  background-color: #5A6E82;
+  border-color: rgba(255, 255, 227, 0.24);
+}
+
+html[data-theme="nomad"] :where(
+  aside,
+  .bg-\[\#14141a\]:not(input):not(textarea):not(select):not(button.rounded-full):not(code),
+  [class*="bg-[#1e1e26]"]:not(input):not(textarea):not(select),
+  .bg-surface\/90,
+  .bg-surface\/70
+) :where(
+  a.bg-primary,
+  a.bg-primary\/70,
+  button.bg-primary,
+  button.bg-primary\/70,
+  button.bg-\[\#14141a\],
+  button[class*="bg-[#1e1e26]"],
+  .hover\:bg-\[\#252530\]
+):hover {
+  background-color: #4B5F74;
+  border-color: rgba(255, 255, 227, 0.58);
+  color: #FFFFFF;
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) a.hover\:bg-accent.hover\:text-primary:hover {
+  background-color: #FFFFE3;
+  color: #1D2B3A;
+  border-color: #FFFFE3;
+}
+
+/* Primary CTA buttons inside #6D8196 cards */
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) :is(button.bg-accent, a.bg-accent) {
+  background-color: #4A5E72;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 227, 0.45);
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) :is(button.bg-accent, a.bg-accent) :where(.text-primary, svg) {
+  color: #FFFFFF;
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) :is(button.bg-accent, a.bg-accent):hover {
+  background-color: #3D5062;
+  border-color: #FFFFE3;
+}
+
+/* Progress ring, progress bars, and dashboard bar charts inside #6D8196 cards */
+html[data-theme="nomad"] .bg-\[\#14141a\] svg circle.text-slate-800 {
+  color: rgba(255, 255, 227, 0.24);
+}
+
+html[data-theme="nomad"] .bg-\[\#14141a\] svg circle.text-accent {
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) :is(div.rounded-full.bg-accent, div.rounded-t-md.bg-accent, div.rounded-t-md.bg-accent\/80) {
+  background-color: #FFFFE3;
+}
+
+html[data-theme="nomad"] .bg-\[\#14141a\] div.bg-slate-800\/60 {
+  background-color: rgba(255, 255, 227, 0.16);
+}
+
+/* RecommendedResourceCard & quick prompts inside AiTutorChat window */
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 div.group.bg-\[\#14141a\] {
+  background-color: #576B80;
+  border-color: rgba(255, 255, 227, 0.28);
+}
+
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 div.group.bg-\[\#14141a\]:hover {
+  background-color: #4D6176;
+  border-color: rgba(255, 255, 227, 0.6);
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) .bg-primary\/60 button.bg-primary,
+html[data-theme="nomad"] .bg-accent\/10 button.bg-primary {
+  background-color: #6D8196;
+  border-color: rgba(255, 255, 227, 0.38);
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) .bg-primary\/60 button.bg-primary:hover,
+html[data-theme="nomad"] .bg-accent\/10 button.bg-primary:hover {
+  background-color: #5A6E82;
+  border-color: rgba(255, 255, 227, 0.72);
+  color: #FFFFFF;
+}
+
+/* Active / selected toggles, options, nav links, and saved bookmarks inside #6D8196 */
+html[data-theme="nomad"] :is(
+  aside a[aria-current="page"],
+  aside button[role="radio"][aria-checked="true"],
+  .p-1\.5.bg-primary button.bg-accent.text-primary,
+  .p-1 button.bg-accent.text-primary,
+  .bg-surface\/90 button.border-accent.text-accent,
+  .bg-\[\#14141a\] button.rounded-full.bg-accent,
+  [class*="bg-[#1e1e26]"] button.bg-accent.text-primary:not([aria-label="Send message"]),
+  button.bg-accent\/15.text-accent,
+  button.bg-accent\/20.text-accent,
+  button.bg-accent\/10.border-accent,
+  button[title*="Saved" i],
+  button[title*="Bookmarked" i]
+) {
+  background-color: #FFFFE3;
+  color: #1D2B3A;
+  border-color: #FFFFE3;
+}
+
+html[data-theme="nomad"] :is(
+  aside a[aria-current="page"],
+  aside button[role="radio"][aria-checked="true"],
+  .p-1\.5.bg-primary button.bg-accent.text-primary,
+  .p-1 button.bg-accent.text-primary,
+  .bg-surface\/90 button.border-accent.text-accent,
+  .bg-\[\#14141a\] button.rounded-full.bg-accent,
+  [class*="bg-[#1e1e26]"] button.bg-accent.text-primary:not([aria-label="Send message"]),
+  button.bg-accent\/15.text-accent,
+  button.bg-accent\/20.text-accent,
+  button.bg-accent\/10.border-accent,
+  button[title*="Saved" i],
+  button[title*="Bookmarked" i]
+) :where(*, .text-white, .text-accent, .text-primary, svg) {
+  color: #1D2B3A;
+}
+
+html[data-theme="nomad"] :is(
+  .p-1\.5.bg-primary button.bg-accent.text-primary,
+  .bg-surface\/90 button.border-accent.text-accent
+) :where(.text-slate-400, .text-primary\/80) {
+  color: #485A6E;
+}
+
+html[data-theme="nomad"] button.bg-accent\/10.border-accent > div.bg-accent {
+  background-color: #6D8196;
+  border-color: #6D8196;
+  color: #FFFFE3;
+}
+
+/* AI Tutor Chat Bubbles & Markdown readability */
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 div.rounded-2xl.rounded-tl-sm {
+  background-color: #FFFFE3;
+  color: #1B2836;
+  border-color: rgba(255, 255, 227, 0.7);
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm :where(p, span, div, li, td, strong, em, blockquote, .text-white, .text-slate-200, .text-slate-300, .text-slate-400) {
+  color: #1B2836;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm .text-slate-400 {
+  color: #475A6E;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm :where(.text-accent, a) {
+  color: #3E5266;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm blockquote {
+  border-color: #6D8196;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm code.bg-\[\#14141a\] {
+  background-color: rgba(109, 129, 150, 0.14);
+  color: #334659;
+  border-color: rgba(109, 129, 150, 0.35);
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm div.bg-\[\#14141a\] {
+  background-color: #2D3D4E;
+  border-color: #4D6278;
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm div.bg-\[\#14141a\] :where(div, span, button, pre, code, svg) {
+  color: #FFFFE3;
+  border-color: rgba(255, 255, 227, 0.22);
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm thead tr.bg-\[\#14141a\] {
+  background-color: #6D8196;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm thead th.text-white {
+  color: #FFFFFF;
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm table {
+  border-color: rgba(109, 129, 150, 0.28);
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm tbody tr {
+  border-color: rgba(109, 129, 150, 0.22);
+}
+
+html[data-theme="nomad"] div.rounded-2xl.rounded-tl-sm span.rounded-full.bg-accent {
+  background-color: #6D8196;
+}
+
+/* User chat bubble & Send button */
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 div.rounded-2xl.rounded-tr-sm.bg-accent {
+  background-color: #465A6E;
+  color: #FFFFFF;
+  border: 1px solid rgba(255, 255, 227, 0.35);
+}
+
+html[data-theme="nomad"] button[aria-label="Send message"] {
+  background-color: #FFFFE3;
+  border: 1px solid #FFFFE3;
+  color: #1D2B3A;
+}
+
+html[data-theme="nomad"] button[aria-label="Send message"] svg {
+  color: #1D2B3A;
+}
+
+html[data-theme="nomad"] button[aria-label="Send message"]:hover:not(:disabled) {
+  background-color: #F2F2CF;
+}
+
+/* Tutor avatar in chat bar */
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 .bg-primary\/90 .w-10.h-10.bg-accent {
+  background-color: #FFFFE3;
+  color: #2B3D4E;
+}
+
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 .bg-primary\/90 .w-10.h-10.bg-accent svg {
+  color: #2B3D4E;
+}
+
+html[data-theme="nomad"] div.bg-\[\#1e1e26\]\/90 .w-3.h-3.rounded-full.bg-accent {
+  background-color: #34D399;
+}
+
+/* Inputs, Textareas, Select Dropdowns, & Search Icons */
+html[data-theme="nomad"] :is(input:not([type="checkbox"]):not([type="radio"]), textarea, select) {
+  background-color: #FFFFF3;
+  color: #1A2733;
+  border-color: rgba(83, 102, 122, 0.48);
+}
+
+html[data-theme="nomad"] :where(.bg-\[\#14141a\], [class*="bg-[#1e1e26]"]) :is(input, textarea, select) {
+  border-color: rgba(255, 255, 227, 0.5);
+}
+
+html[data-theme="nomad"] :is(input, textarea)::placeholder {
+  color: #5C6F82;
+}
+
+html[data-theme="nomad"] :is(input, textarea, select):focus {
+  border-color: #3D5063;
+}
+
+html[data-theme="nomad"] select option {
+  background-color: #FFFFE3;
+  color: #1A2733;
+}
+
+html[data-theme="nomad"] .relative:has(> input) > svg {
+  color: #526579;
+}
+
+/* Preserve media thumbnail overlays */
+html[data-theme="nomad"] :where(.bg-black\/65, .bg-black\/70, .bg-black\/75).text-white {
+  color: #FFFFFF;
+}
+
+/* Quiz Correct / Incorrect & Error / Warning Semantic Banners */
+html[data-theme="nomad"] :is(button.bg-accent\/20, button.bg-accent\/15).border-accent.text-accent {
+  background-color: #D1FAE5;
+  border-color: #10B981;
+  color: #065F46;
+}
+
+html[data-theme="nomad"] :is(button.bg-accent\/20, button.bg-accent\/15).border-accent.text-accent * {
+  color: #065F46;
+}
+
+html[data-theme="nomad"] .bg-red-950\/40 {
+  background-color: #FEE2E2;
+  border-color: #DC2626;
+  color: #991B1B;
+}
+
+html[data-theme="nomad"] .bg-red-950\/40 :is(.text-red-200, .text-red-400, .text-white, span) {
+  color: #991B1B;
+}
+
+html[data-theme="nomad"] .bg-red-950\/40 button {
+  background-color: #6D8196;
+  border-color: #596D82;
+  color: #FFFFFF;
+}
+
+html[data-theme="nomad"] .bg-red-950\/40 button :is(span, svg) {
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] .bg-amber-950\/30 {
+  background-color: #FEF3C7;
+  border-color: #D97706;
+  color: #78350F;
+}
+
+html[data-theme="nomad"] .bg-amber-950\/30 :is(.text-white, .text-slate-300, .text-amber-200, .text-accent) {
+  color: #78350F;
+}
+
+html[data-theme="nomad"] .bg-amber-950\/30 a.bg-accent,
+html[data-theme="nomad"] .bg-amber-950\/30 a.bg-accent * {
+  color: #FFFFFF;
+}
+
+html[data-theme="nomad"] .bg-amber-950\/30 button.bg-primary {
+  background-color: #6D8196;
+  border-color: #596D82;
+  color: #FFFFE3;
+}
+
+html[data-theme="nomad"] .bg-amber-950\/30 button.bg-primary * {
+  color: #FFFFE3;
 }

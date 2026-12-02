@@ -1,4 +1,5 @@
 import { seedSkills, seedRoadmaps, seedResources, seedQuizzes } from './data/seedData.js';
+import { fetchLiveResourcesForSkill } from './liveResources.js';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -18,7 +19,9 @@ let db = {
   roadmaps: { ...seedRoadmaps },
   resources: { ...seedResources },
   quizzes: { ...seedQuizzes },
-  userProgress: {}
+  userProgress: {},
+  quizSessions: {},
+  quizAttempts: []
 };
 
 // Load existing DB if present
@@ -28,10 +31,12 @@ if (fs.existsSync(DB_FILE)) {
     const parsed = JSON.parse(raw);
     db = {
       skills: [...seedSkills, ...(parsed.customSkills || [])],
-      roadmaps: { ...seedRoadmaps, ...(parsed.roadmaps || {}) },
-      resources: { ...seedResources, ...(parsed.resources || {}) },
-      quizzes: { ...seedQuizzes, ...(parsed.quizzes || {}) },
-      userProgress: parsed.userProgress || {}
+      roadmaps: { ...(parsed.roadmaps || {}), ...seedRoadmaps },
+      resources: { ...(parsed.resources || {}), ...seedResources },
+      quizzes: { ...(parsed.quizzes || {}), ...seedQuizzes },
+      userProgress: parsed.userProgress || {},
+      quizSessions: parsed.quizSessions || {},
+      quizAttempts: Array.isArray(parsed.quizAttempts) ? parsed.quizAttempts : []
     };
   } catch (err) {
     console.warn("Could not read existing database.json, starting with seed data:", err.message);
@@ -46,7 +51,9 @@ function persist() {
       roadmaps: db.roadmaps,
       resources: db.resources,
       quizzes: db.quizzes,
-      userProgress: db.userProgress
+      userProgress: db.userProgress,
+      quizSessions: db.quizSessions,
+      quizAttempts: db.quizAttempts
     }, null, 2));
   } catch (err) {
     console.error("Error persisting DB:", err);
@@ -102,11 +109,97 @@ export function getResources(skillId, level = 'beginner') {
   }
 
   const skill = getSkillById(normId);
-  const generated = generateDynamicResources(skill.name, normLevel);
+  const topics = getRoadmap(normId, normLevel);
+  const generated = generateDynamicResources(skill.name, normLevel, topics);
   if (!db.resources[normId]) db.resources[normId] = {};
   db.resources[normId][normLevel] = generated;
   persist();
   return generated;
+}
+
+function hasMinimumRichCounts(list) {
+  const yt = list.filter((r) => r.type === 'youtube' && /watch\?v=/.test(r.url || '')).length;
+  const cr = list.filter((r) => r.type === 'course').length;
+  const bk = list.filter((r) => r.type === 'book').length;
+  return yt >= 3 && cr >= 3 && bk >= 3;
+}
+
+export async function ensureRichResources(skillId, level = 'beginner') {
+  const normId = skillId.toLowerCase().trim();
+  const normLevel = ['beginner', 'intermediate', 'advanced'].includes(String(level).toLowerCase().trim())
+    ? String(level).toLowerCase().trim()
+    : 'beginner';
+
+  const skill = getSkillById(normId);
+  const topics = getRoadmap(normId, normLevel);
+  let baseList = [...(getResources(normId, normLevel) || [])];
+
+  // For seeded skills, supplement from sibling levels of the same skill first if a single level has <3 of a type
+  if (seedResources[normId] && !hasMinimumRichCounts(baseList)) {
+    const seenIds = new Set(baseList.map((r) => r.id));
+    const siblingOrder = ['beginner', 'intermediate', 'advanced'].filter((l) => l !== normLevel);
+
+    for (const targetType of ['youtube', 'course', 'book']) {
+      let count = baseList.filter((r) => r.type === targetType).length;
+      for (const sibLvl of siblingOrder) {
+        if (count >= 3) break;
+        const sibItems = (seedResources[normId][sibLvl] || []).filter(
+          (r) => r.type === targetType && !seenIds.has(r.id)
+        );
+        for (const item of sibItems) {
+          if (count >= 3) break;
+          seenIds.add(item.id);
+          baseList.push({
+            ...item,
+            difficulty: item.difficulty || sibLvl,
+          });
+          count++;
+        }
+      }
+    }
+  }
+
+  // If still below 3 real videos, 3 courses, or 3 books (e.g. custom skills or smaller level sets), fetch live real resources
+  if (!hasMinimumRichCounts(baseList)) {
+    // Drop generic search-only placeholder items when real live results arrive
+    const realExisting = baseList.filter((r) => !String(r.id || '').startsWith('dyn-'));
+    try {
+      const liveItems = await fetchLiveResourcesForSkill({
+        skillName: skill.name,
+        level: normLevel,
+        roadmapTopics: topics,
+        existingResources: realExisting,
+      });
+
+      if (liveItems.length > 0) {
+        const seenUrls = new Set(realExisting.map((r) => r.url));
+        const merged = [...realExisting];
+        for (const item of liveItems) {
+          if (!seenUrls.has(item.url)) {
+            seenUrls.add(item.url);
+            merged.push(item);
+          }
+        }
+        // Keep non-replaced base items if a live category came back empty
+        for (const oldItem of baseList) {
+          if (!seenUrls.has(oldItem.url)) {
+            const typeHasLive = merged.some((m) => m.type === oldItem.type);
+            if (!typeHasLive) {
+              merged.push(oldItem);
+            }
+          }
+        }
+        baseList = merged;
+        if (!db.resources[normId]) db.resources[normId] = {};
+        db.resources[normId][normLevel] = baseList;
+        persist();
+      }
+    } catch {
+      // Keep baseList on transient network error
+    }
+  }
+
+  return baseList;
 }
 
 export function getQuiz(skillId, level = 'beginner') {
@@ -139,6 +232,80 @@ export function saveProgress(userId, skillId, level, progressData) {
 export function getProgress(userId, skillId, level) {
   const key = `${userId}_${skillId}_${level}`;
   return db.userProgress[key] || { completedTopics: [], quizScore: null, quizCompleted: false };
+}
+
+export function getAllProgressForUser(userId = 'guest_user') {
+  const prefix = `${userId}_`;
+  const results = [];
+  for (const [key, value] of Object.entries(db.userProgress || {})) {
+    if (!key.startsWith(prefix)) continue;
+    const remainder = key.slice(prefix.length);
+    const lastUnderscore = remainder.lastIndexOf('_');
+    if (lastUnderscore === -1) continue;
+    const skillId = remainder.slice(0, lastUnderscore);
+    const level = remainder.slice(lastUnderscore + 1);
+    results.push({
+      skillId,
+      level,
+      completedTopics: value.completedTopics || [],
+      quizScore: value.quizScore ?? null,
+      quizCompleted: Boolean(value.quizCompleted),
+      updatedAt: value.updatedAt || null
+    });
+  }
+  return results;
+}
+
+const MAX_QUIZ_SESSIONS = 80;
+const MAX_QUIZ_ATTEMPTS = 200;
+
+export function saveQuizSession(session) {
+  if (!session?.sessionId) return null;
+  if (!db.quizSessions || typeof db.quizSessions !== 'object') {
+    db.quizSessions = {};
+  }
+  db.quizSessions[session.sessionId] = session;
+
+  const entries = Object.entries(db.quizSessions);
+  if (entries.length > MAX_QUIZ_SESSIONS) {
+    entries
+      .sort((a, b) => new Date(a[1]?.createdAt || 0) - new Date(b[1]?.createdAt || 0))
+      .slice(0, entries.length - MAX_QUIZ_SESSIONS)
+      .forEach(([id]) => {
+        delete db.quizSessions[id];
+      });
+  }
+
+  persist();
+  return session;
+}
+
+export function getQuizSession(sessionId) {
+  if (!sessionId || !db.quizSessions) return null;
+  return db.quizSessions[sessionId] || null;
+}
+
+export function saveQuizAttempt(attempt) {
+  if (!Array.isArray(db.quizAttempts)) {
+    db.quizAttempts = [];
+  }
+  const record = {
+    ...attempt,
+    id: attempt.id || `attempt-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+    attemptedAt: attempt.attemptedAt || new Date().toISOString()
+  };
+  db.quizAttempts = [record, ...db.quizAttempts].slice(0, MAX_QUIZ_ATTEMPTS);
+  persist();
+  return record;
+}
+
+export function getQuizAttempts({ userId = 'guest_user', skillId } = {}) {
+  const list = Array.isArray(db.quizAttempts) ? db.quizAttempts : [];
+  return list.filter((a) => {
+    if (userId && a.userId && a.userId !== userId) return false;
+    if (skillId && String(a.skillId || '').toLowerCase() !== String(skillId).toLowerCase()) return false;
+    return true;
+  });
 }
 
 // Dynamic generators for arbitrary skills
@@ -228,35 +395,77 @@ function generateDynamicRoadmap(skillName, level) {
   }
 }
 
-function generateDynamicResources(skillName, level) {
+function generateDynamicResources(skillName, level, roadmapTopics = []) {
   const enc = encodeURIComponent(skillName);
+  const stage1Id = roadmapTopics[0]?.id || 'dyn-1';
+  const stage2Id = roadmapTopics[1]?.id || stage1Id;
+  const stage3Id = roadmapTopics[2]?.id || stage2Id;
+
   return [
     {
-      id: `dyn-r-1`,
+      id: `dyn-${level}-r-1`,
       type: "youtube",
-      title: `${skillName} Complete ${level.toUpperCase()} Masterclass`,
+      platform: "YouTube",
+      difficulty: level,
+      roadmapTopicId: stage1Id,
+      title: `${skillName} ${level.charAt(0).toUpperCase() + level.slice(1)} Video Search`,
       url: `https://www.youtube.com/results?search_query=${enc}+${level}+tutorial+full+course`,
-      author: `Leading Community Instructors`,
-      durationOrPages: "Comprehensive Video Series",
-      description: `In-depth visual walkthrough of ${skillName} tailored for ${level} practitioners with high-yield demonstrations.`
+      author: `YouTube Curated Search`,
+      durationOrPages: "Video tutorials",
+      description: `Search top-rated visual walkthroughs of ${skillName} tailored for ${level} learners.`,
+      whyRecommended: `Find guided video demonstrations aligned with your ${level} foundations.`
     },
     {
-      id: `dyn-r-2`,
+      id: `dyn-${level}-r-2`,
+      type: "docs",
+      platform: "MDN / Official Search",
+      difficulty: level,
+      roadmapTopicId: stage1Id,
+      title: `${skillName} Official Documentation & Guides`,
+      url: `https://www.google.com/search?q=${enc}+official+documentation+guide`,
+      author: `Official Documentation Search`,
+      durationOrPages: "Reference docs",
+      description: `Locate the primary official documentation, syntax references, and starter guides for ${skillName}.`,
+      whyRecommended: `Official documentation provides accurate specs and canonical examples.`
+    },
+    {
+      id: `dyn-${level}-r-3`,
+      type: "course",
+      platform: "Coursera Search",
+      difficulty: level,
+      roadmapTopicId: stage2Id,
+      title: `${skillName} Structured Online Courses`,
+      url: `https://www.coursera.org/search?query=${enc}`,
+      author: `University & Industry Instructors`,
+      durationOrPages: "Structured courses",
+      description: `Explore structured courses with guided projects and assessments for ${skillName}.`,
+      whyRecommended: `Follows a structured syllabus with exercises for ${level} progression.`
+    },
+    {
+      id: `dyn-${level}-r-4`,
       type: "book",
-      title: `The Comprehensive Guide to Mastering ${skillName}`,
-      url: `https://www.google.com/search?q=${enc}+definitive+guide+book+best`,
-      author: `Field Authorities & Master Practitioners`,
-      durationOrPages: "320 pages",
-      description: `Foundational textbook detailing theory, exercises, mental models, and real-world execution.`
+      platform: "Open Library",
+      difficulty: level,
+      roadmapTopicId: stage2Id,
+      title: `Foundational Books on ${skillName}`,
+      url: `https://openlibrary.org/search?q=${enc}`,
+      author: `Published Authors`,
+      durationOrPages: "Reference books",
+      description: `Browse definitive textbooks and practical handbooks covering ${skillName} theory and drills.`,
+      whyRecommended: `Deepens conceptual foundations alongside hands-on roadmap drills.`
     },
     {
-      id: `dyn-r-3`,
+      id: `dyn-${level}-r-5`,
       type: "article",
-      title: `Deconstructing ${skillName}: Principles, Drills & Frameworks`,
+      platform: "Wikipedia",
+      difficulty: level,
+      roadmapTopicId: stage3Id,
+      title: `${skillName}: Overview, Concepts & Terminology`,
       url: `https://en.wikipedia.org/wiki/${enc}`,
-      author: `Encyclopedic & Practice Repository`,
+      author: `Wikipedia Contributors`,
       durationOrPages: "15 min read",
-      description: `Structured analytical overview of terminology, historical developments, and canonical methods.`
+      description: `Structured analytical overview of core concepts, history, and canonical terminology.`,
+      whyRecommended: `Quick conceptual overview connecting terminology across milestones.`
     }
   ];
 }

@@ -4,6 +4,7 @@ import { ThemeProvider } from './context/ThemeContext';
 import Navbar from './components/Navbar';
 import Sidebar from './components/Sidebar';
 import HomePage from './pages/HomePage';
+import DashboardPage from './pages/DashboardPage';
 import MySkillsPage from './pages/MySkillsPage';
 import WatchlistPage from './pages/WatchlistPage';
 import QuizHubPage from './pages/QuizHubPage';
@@ -39,6 +40,7 @@ export default function App() {
             <main className="flex-1">
               <Routes>
                 <Route path="/" element={<HomePage />} />
+                <Route path="/dashboard" element={<DashboardPage />} />
                 <Route path="/my-skills" element={<MySkillsPage />} />
                 <Route path="/watchlist" element={<WatchlistPage />} />
                 <Route path="/quiz" element={<QuizHubPage />} />

@@ -1,5 +1,5 @@
 {
-  "name": "ai-tutor-server",
+  "name": "skill-verse-server",
   "version": "1.0.0",
   "main": "src/index.js",
   "type": "module",

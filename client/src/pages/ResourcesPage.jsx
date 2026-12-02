@@ -2,16 +2,20 @@ import React, { useState, useEffect } from 'react';
 import { useParams, useSearchParams } from 'react-router-dom';
 import { fetchSkill, fetchResources } from '../services/api';
 import { getSavedResources, recordSkillActivity, toggleSavedResource } from '../utils/userStore';
+import { getYoutubeThumbnailUrl } from '../utils/youtube';
 import SkillHeader from '../components/SkillHeader';
 import { 
   Library, 
   Video, 
   Book, 
   FileText, 
+  FileCode2,
+  GraduationCap,
   ExternalLink, 
   Search, 
   Bookmark, 
   Clock, 
+  Play,
   User
 } from 'lucide-react';
 
@@ -66,7 +70,10 @@ export default function ResourcesPage() {
   };
 
   const filteredResources = resources.filter(r => {
-    const matchesType = filterType === 'all' || r.type === filterType;
+    const matchesType =
+      filterType === 'all' ||
+      r.type === filterType ||
+      (filterType === 'article' && (r.type === 'article' || r.type === 'paper'));
     const matchesSearch = r.title.toLowerCase().includes(search.toLowerCase()) || 
                           r.description.toLowerCase().includes(search.toLowerCase()) ||
                           r.author.toLowerCase().includes(search.toLowerCase());
@@ -77,8 +84,12 @@ export default function ResourcesPage() {
     switch (type) {
       case 'youtube':
         return <Video className="w-5 h-5 text-accent" />;
+      case 'course':
+        return <GraduationCap className="w-5 h-5 text-accent" />;
       case 'book':
         return <Book className="w-5 h-5 text-accent" />;
+      case 'docs':
+        return <FileCode2 className="w-5 h-5 text-accent" />;
       case 'article':
       case 'paper':
         return <FileText className="w-5 h-5 text-accent" />;
@@ -87,16 +98,22 @@ export default function ResourcesPage() {
     }
   };
 
-  const getTypeBadge = (type) => {
+  const getTypeBadge = (type, platform) => {
     switch (type) {
       case 'youtube':
-        return { label: 'Video Masterclass', color: 'bg-accent/10 text-accent border-accent/20' };
+        return { label: platform || 'Video Masterclass', color: 'bg-accent/10 text-accent border-accent/20' };
+      case 'course':
+        return { label: platform || 'Online Course', color: 'bg-accent/10 text-accent border-accent/20' };
       case 'book':
-        return { label: 'Definitive Book', color: 'bg-accent/10 text-accent border-accent/20' };
+        return { label: platform || 'Definitive Book', color: 'bg-accent/10 text-accent border-accent/20' };
+      case 'docs':
+        return { label: platform || 'Official Docs', color: 'bg-accent/10 text-accent border-accent/20' };
+      case 'tutorial':
+        return { label: platform || 'Tutorial', color: 'bg-accent/10 text-accent border-accent/20' };
       case 'paper':
-        return { label: 'Research Paper', color: 'bg-accent/10 text-accent border-accent/20' };
+        return { label: platform || 'Research Paper', color: 'bg-accent/10 text-accent border-accent/20' };
       default:
-        return { label: 'Article / Guide', color: 'bg-accent/10 text-accent border-accent/20' };
+        return { label: platform || 'Article / Guide', color: 'bg-accent/10 text-accent border-accent/20' };
     }
   };
 
@@ -115,7 +132,10 @@ export default function ResourcesPage() {
             {[
               { id: 'all', label: 'All Resources' },
               { id: 'youtube', label: 'Videos' },
+              { id: 'course', label: 'Courses' },
               { id: 'book', label: 'Books' },
+              { id: 'docs', label: 'Official Docs' },
+              { id: 'tutorial', label: 'Tutorials' },
               { id: 'article', label: 'Articles & Papers' }
             ].map(tab => (
               <button
@@ -147,47 +167,84 @@ export default function ResourcesPage() {
         {/* Resources Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredResources.map(res => {
-            const badge = getTypeBadge(res.type);
+            const badge = getTypeBadge(res.type, res.platform);
             const isSaved = savedIds.includes(res.id);
+            const ytThumb = getYoutubeThumbnailUrl(res.url, 'mqdefault');
+            const visualImg = ytThumb || res.imageUrl || null;
+            const isBook = res.type === 'book';
 
             return (
               <div
                 key={res.id}
-                className="bg-[#1e1e26]/80 border border-slate-800/80 hover:border-accent/60 rounded-3xl p-6 flex flex-col justify-between transition-all duration-200 hover:shadow-xl hover:shadow-accent/10 group"
+                className="bg-[#1e1e26]/80 border border-slate-800/80 hover:border-accent/60 rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-200 hover:shadow-xl hover:shadow-accent/10 group"
               >
                 <div>
-                  <div className="flex items-start justify-between gap-3 mb-4">
-                    <div className="w-12 h-12 rounded-2xl bg-primary border border-slate-700/60 flex items-center justify-center">
-                      {getIconForType(res.type)}
+                  {visualImg && (
+                    <a
+                      href={res.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`relative block aspect-video w-full bg-primary border-b border-slate-800 overflow-hidden ${
+                        isBook ? 'flex items-center justify-center p-3' : ''
+                      }`}
+                    >
+                      <img
+                        src={visualImg}
+                        alt={res.title}
+                        loading="lazy"
+                        onError={(e) => {
+                          e.currentTarget.style.display = 'none';
+                        }}
+                        className={
+                          isBook
+                            ? 'h-full w-auto max-w-full object-contain rounded shadow-md group-hover:scale-[1.03] transition-transform duration-300'
+                            : 'w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-300'
+                        }
+                      />
+                      {ytThumb && (
+                        <div className="absolute inset-0 bg-black/20 group-hover:bg-black/10 transition-colors flex items-center justify-center">
+                          <div className="w-11 h-11 rounded-full bg-black/65 text-white border border-white/25 group-hover:bg-accent group-hover:text-primary group-hover:border-accent flex items-center justify-center shadow-md transition-all">
+                            <Play className="w-4 h-4 fill-current ml-0.5" />
+                          </div>
+                        </div>
+                      )}
+                    </a>
+                  )}
+
+                  <div className="p-6 pb-0">
+                    <div className="flex items-start justify-between gap-3 mb-4">
+                      <div className="w-12 h-12 rounded-2xl bg-primary border border-slate-700/60 flex items-center justify-center">
+                        {getIconForType(res.type)}
+                      </div>
+                      <div className="flex items-center gap-2">
+                        <span className={`text-[11px] font-semibold px-2.5 py-1 rounded-full border ${badge.color}`}>
+                          {badge.label}
+                        </span>
+                        <button
+                          onClick={() => toggleSave(res.id)}
+                          className={`p-1.5 rounded-lg border transition ${
+                            isSaved
+                              ? 'bg-accent text-primary border-accent'
+                              : 'bg-primary text-slate-400 hover:text-accent border-slate-700 hover:border-accent/40'
+                          }`}
+                          title={isSaved ? "Saved to bookmarks" : "Bookmark resource"}
+                        >
+                          <Bookmark className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
                     </div>
-                    <div className="flex items-center gap-2">
-                      <span className={`text-[11px] font-semibold px-2.5 py-1 rounded-full border ${badge.color}`}>
-                        {badge.label}
-                      </span>
-                      <button
-                        onClick={() => toggleSave(res.id)}
-                        className={`p-1.5 rounded-lg border transition ${
-                          isSaved
-                            ? 'bg-accent text-primary border-accent'
-                            : 'bg-primary text-slate-400 hover:text-accent border-slate-700 hover:border-accent/40'
-                        }`}
-                        title={isSaved ? "Saved to bookmarks" : "Bookmark resource"}
-                      >
-                        <Bookmark className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
+
+                    <h3 className="text-lg font-bold text-white group-hover:text-accent transition-colors line-clamp-2">
+                      {res.title}
+                    </h3>
+
+                    <p className="text-xs text-slate-400 mt-2 line-clamp-3 leading-relaxed">
+                      {res.whyRecommended || res.description}
+                    </p>
                   </div>
-
-                  <h3 className="text-lg font-bold text-white group-hover:text-accent transition-colors line-clamp-2">
-                    {res.title}
-                  </h3>
-
-                  <p className="text-xs text-slate-400 mt-2 line-clamp-3 leading-relaxed">
-                    {res.description}
-                  </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-slate-800/80">
+                <div className="mt-6 mx-6 mb-6 pt-4 border-t border-slate-800/80">
                   <div className="flex items-center justify-between text-xs text-slate-400 mb-3">
                     <span className="flex items-center gap-1">
                       <User className="w-3.5 h-3.5 text-slate-500" />

@@ -30,19 +30,87 @@ export async function fetchQuiz(skillId, level = 'beginner') {
   return res.json();
 }
 
-export async function sendChatMessage({ skill, level, message, history }) {
+export async function generateAiQuiz(config) {
+  const res = await fetch(`${BASE_URL}/quiz/generate`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(config)
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const err = new Error(data.error || 'Failed to generate AI quiz');
+    err.status = res.status;
+    err.code = data.code || 'QUIZ_GENERATE_ERROR';
+    throw err;
+  }
+  return data;
+}
+
+export async function evaluateAiQuiz(payload) {
+  const res = await fetch(`${BASE_URL}/quiz/evaluate`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(payload)
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const err = new Error(data.error || 'Failed to evaluate quiz answers');
+    err.status = res.status;
+    err.code = data.code || 'QUIZ_EVALUATE_ERROR';
+    throw err;
+  }
+  return data;
+}
+
+export async function fetchQuizAttempts({ userId = 'guest_user', skillId } = {}) {
+  const params = new URLSearchParams({ userId });
+  if (skillId) params.set('skillId', skillId);
+  const res = await fetch(`${BASE_URL}/quiz/attempts?${params.toString()}`);
+  if (!res.ok) throw new Error('Failed to fetch quiz attempts');
+  return res.json();
+}
+
+export async function fetchHealth() {
+  const res = await fetch(`${BASE_URL}/health`);
+  if (!res.ok) throw new Error('Failed to check server health');
+  return res.json();
+}
+
+export async function fetchRecommendedResources({ skillId, level = 'beginner', userContext = {}, query = '' }) {
+  const res = await fetch(`${BASE_URL}/recommendations`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ skillId, level, userContext, query })
+  });
+  if (!res.ok) throw new Error('Failed to fetch recommended resources');
+  return res.json();
+}
+
+export async function sendChatMessage({ skill, skillId, level, message, history, userContext }) {
   const res = await fetch(`${BASE_URL}/chat`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ skill, level, message, history })
+    body: JSON.stringify({ skill, skillId, level, message, history, userContext })
   });
-  if (!res.ok) throw new Error('Failed to communicate with AI Tutor');
-  return res.json();
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) {
+    const err = new Error(data.error || 'Failed to communicate with Skill Verse AI');
+    err.status = res.status;
+    err.code = data.code || 'CHAT_ERROR';
+    throw err;
+  }
+  return data;
 }
 
 export async function fetchProgress(skillId, level, userId = 'guest_user') {
   const res = await fetch(`${BASE_URL}/progress/${skillId}/${level}?userId=${userId}`);
   if (!res.ok) throw new Error('Failed to fetch progress');
+  return res.json();
+}
+
+export async function fetchAllProgress(userId = 'guest_user') {
+  const res = await fetch(`${BASE_URL}/progress?userId=${userId}`);
+  if (!res.ok) throw new Error('Failed to fetch aggregate progress');
   return res.json();
 }
 
